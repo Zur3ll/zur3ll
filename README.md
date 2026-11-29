@@ -6,10 +6,11 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.24.2-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-50-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.24.3-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-50-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 📣 **v1.24.3 — Un salon par genre de pub** : choisis un salon différent pour chaque genre de pub interserveur (par exemple #pub-airsoft et #pub-gaming). Sans salon à part, les pubs arrivent dans le salon principal. Réglage dans `/config` → Publicité interserveur → 📍 Salons.
 - 🔗 **v1.24.2 — Invitations autorisées par salon** : l'anti-invitations laisse passer les liens dans les salons que tu choisis (partenariats, pub…) et dans leurs fils. Réglage dans `/config` → Protection.
 - ❤️ **v1.24.1 — « Je t'aime » partout** : le bot le repère n'importe où dans un message et sous toutes ses formes (jtm, JE T'AIIIME, j3 t41m3, i love you…). Et si tu lui dis « je t'aime pas »… il le prend mal 😢
 - 🤖 **v1.24.0 — Sanctions en langage naturel** : demande simplement à l'assistant « @TDA Bot mute @Pierre 10 min pour spam ». Il vérifie tes permissions, prépare la sanction et tu confirmes avec un bouton. Avertissement, mute, expulsion et bannissement sont enregistrés dans le casier.
@@ -64,7 +65,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🟣 **Lives Twitch** | Annonce automatique quand un streamer passe en live, rôle « en live » pour les membres qui streament |
 | 📺 **Annonces YouTube** | Nouvelles vidéos et Shorts annoncés avec le lecteur intégré |
 | 🌐 **Réseaux sociaux** | Panneau avec un bouton par réseau, mis à jour tout seul |
-| 📣 **Publicité interserveur** | `/pub` : ta pub diffusée chez les partenaires, validée avant publication |
+| 📣 **Publicité interserveur** | `/pub` : ta pub diffusée chez les partenaires, validée avant publication, un salon par genre si tu veux |
 | 🎮 **Jeux gratuits** | Jeux offerts sur Epic Games, Steam et GOG |
 
 ### 🔊 Vocal, musique et outils
