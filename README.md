@@ -1,15 +1,19 @@
 # 🍺 T'DA Bot
 
+![T'DA — Tango Delta Alpha, bot officiel · Airsoft, FPS, communauté](assets/banniere-tda.png)
+
 **Bot Discord français tout-en-un, multi-serveurs.** Chaque serveur a ses propres réglages, et tout se configure avec une seule commande : `/config`.
 
 [![Ajouter T'DA Bot](https://img.shields.io/badge/Ajouter%20T'DA%20Bot-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/oauth2/authorize?client_id=1561021606036504667&permissions=8&scope=bot+applications.commands)
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.25.1-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-50-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.26.1-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-50-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🖼️ **v1.26.1 — La bannière de T'DA** : « Tango Delta Alpha » s'affiche en grand dans le message de présentation du bot, sur le serveur et en message privé.
+- 📻 **v1.26.0 — T'DA parle comme à la radio !** « ✅ **Reçu.** » devant les confirmations, « ❌ **Négatif.** » devant les erreurs, et les annonces (niveaux, giveaways, alertes de raid, lives, anniversaires…) sont réécrites avec sa voix. L'assistant IA devient T'DA lui aussi. Les textes personnalisés par ton serveur ne changent pas.
 - 📋 **v1.25.1 — Présentation plus lisible** : dans le message d'accueil du bot, les modules sont regroupés dans un seul bloc, avec une ligne par catégorie.
 - 📻 **v1.25.0 — Voici T'DA, la mascotte !** Quand tu ajoutes le bot, T'DA se présente aussi en message privé, avec les premiers pas et tous les modules.
 - 📣 **v1.24.3 — Un salon par genre de pub** : choisis un salon différent pour chaque genre de pub interserveur (par exemple #pub-airsoft et #pub-gaming). Sans salon à part, les pubs arrivent dans le salon principal. Réglage dans `/config` → Publicité interserveur → 📍 Salons.
@@ -78,7 +82,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 💤 **Système AFK** | Déplace les membres inactifs en vocal, `/afk` pour y aller soi-même |
 | 🎵 **Musique** | SoundCloud, Spotify, YouTube, Apple Music, file d'attente, boucle, volume |
 | 🌍 **Traduction** | `/traduire` ou clic droit sur un message |
-| 🤖 **Assistant IA** | Mentionne le bot pour lui poser une question, ou pour lui demander une sanction (avec confirmation) |
+| 🤖 **Assistant IA** | T'DA répond à tes questions avec sa voix de radio, et peut préparer une sanction (avec confirmation) |
 | 🔢 **Compteurs** | Membres, personnes en ligne, boosts, parties créées… ou compteurs personnalisés |
 | 📈 **Statistiques** | Graphiques d'activité, classements, bilan hebdomadaire, option pour ne pas être compté |
 
