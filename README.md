@@ -8,10 +8,11 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.26.2-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-50-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.26.3-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-50-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 💰 **v1.26.3 — Économie publique ou discrète** : choisis dans `/config` → Économie si les réponses de `/argent` et `/boutique voir` sont visibles par tous ou seulement par le membre. Les dons entre membres restent publics, pour que le bénéficiaire soit prévenu.
 - 🎄 **v1.26.2 — Calendrier de l'Avent discret** : en ouvrant une case, tu découvres ta récompense dans un message visible par toi seul. Plus d'annonce dans le salon, qui reste propre.
 - 🖼️ **v1.26.1 — La bannière de T'DA** : « Tango Delta Alpha » s'affiche en grand dans le message de présentation du bot, sur le serveur et en message privé.
 - 📻 **v1.26.0 — T'DA parle comme à la radio !** « ✅ **Reçu.** » devant les confirmations, « ❌ **Négatif.** » devant les erreurs, et les annonces (niveaux, giveaways, alertes de raid, lives, anniversaires…) sont réécrites avec sa voix. L'assistant IA devient T'DA lui aussi. Les textes personnalisés par ton serveur ne changent pas.
@@ -57,7 +58,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🎭 **Rôles-réactions** | Rôles avec réactions ou boutons |
 | 🎉 **Giveaways** | Lancer, terminer, relancer : ils continuent même après un redémarrage |
 | 🎯 **Parties d'airsoft** | Inscriptions par boutons, liste d'attente, rappels en MP, validation par le staff, lien de billetterie |
-| 💰 **Économie** | Monnaie « T'Coins », travail, classement, boutique avec liens et images |
+| 💰 **Économie** | Monnaie « T'Coins », travail, classement, boutique avec liens et images, réponses publiques ou discrètes |
 | 🎁 **QR codes de récompense** | Le staff crée un code qui donne des T'Coins, valable 24 h |
 | ⭐ **Niveaux et XP** | XP en discutant et en vocal, rôles débloqués, T'Coins à chaque niveau |
 | 🎂 **Anniversaires** | Annonce le jour J et rôle d'anniversaire, sur un seul serveur ou sur tous tes serveurs |
