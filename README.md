@@ -8,10 +8,11 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.29.2-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-52-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.29.3-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-52-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🙈 **v1.29.3 — Logs plus propres** : choisis des salons ignorés dans `/config` → Logs. Leurs messages, leur vocal et leurs modifications ne sont plus journalisés (une catégorie ignorée couvre tous ses salons). Et les compteurs du bot ne remplissent plus les logs à chaque mise à jour.
 - 🎭 **v1.29.1 et v1.29.2 — Rôles réservés** : un rôle du panneau de rôles-réactions peut être réservé aux membres qui ont déjà d'autres rôles, jusqu'à 5. Tu choisis si un seul de ces rôles suffit ou s'il les faut tous. Sans le bon rôle, le membre est poliment refusé. Réglage avec `/roles ajouter` ou `/roles condition`.
 - 📻 **v1.29.0 — Canal radio avec le créateur** : en message privé avec le bot, `/parler-au-createur` ouvre un canal radio. Tes messages sont transmis au créateur (📡 = bien reçu) et ses réponses t'arrivent au même endroit. Finis par « à vous » quand tu attends une réponse, et par « terminé » pour clôturer. Le canal se ferme tout seul après 48 h sans message, et rien n'est enregistré.
 - 🐛 **v1.28.1 — `/bug` et `/suggestion` en message privé** : tu peux maintenant les utiliser directement en MP avec le bot.
@@ -50,7 +51,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🛡️ **Protection** | Anti-raid, anti-invitations avec salons autorisés, verrouillage du serveur, bilan de sécurité hebdomadaire noté sur 100 |
 | 🔨 **Modération** | `/warn`, `/mute`, `/kick`, `/ban` temporaire, `/clear`, `/purge`… casier des sanctions et échelle automatique |
 | 🚫 **Mots interdits** | Supprime les messages contenant les mots choisis, même déguisés |
-| 📜 **Logs** | Messages, membres, rôles, invitations, AutoMod, vocal… et chaque changement fait dans `/config` |
+| 📜 **Logs** | Messages, membres, rôles, invitations, AutoMod, vocal… et chaque changement fait dans `/config`, avec des salons ignorés au choix |
 | 📖 **Règlement** | Règlement en sections, validé par un bouton qui donne un rôle |
 | 🎫 **Tickets** | Tickets par sujet avec formulaires, prise en charge, priorité, ajout de membres |
 | 📅 **Absences du staff** | Formulaire d'absence, validation par les responsables, retour annoncé |
