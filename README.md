@@ -8,10 +8,11 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.26.1-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-50-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.26.2-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-50-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🎄 **v1.26.2 — Calendrier de l'Avent discret** : en ouvrant une case, tu découvres ta récompense dans un message visible par toi seul. Plus d'annonce dans le salon, qui reste propre.
 - 🖼️ **v1.26.1 — La bannière de T'DA** : « Tango Delta Alpha » s'affiche en grand dans le message de présentation du bot, sur le serveur et en message privé.
 - 📻 **v1.26.0 — T'DA parle comme à la radio !** « ✅ **Reçu.** » devant les confirmations, « ❌ **Négatif.** » devant les erreurs, et les annonces (niveaux, giveaways, alertes de raid, lives, anniversaires…) sont réécrites avec sa voix. L'assistant IA devient T'DA lui aussi. Les textes personnalisés par ton serveur ne changent pas.
 - 📋 **v1.25.1 — Présentation plus lisible** : dans le message d'accueil du bot, les modules sont regroupés dans un seul bloc, avec une ligne par catégorie.
@@ -60,7 +61,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🎁 **QR codes de récompense** | Le staff crée un code qui donne des T'Coins, valable 24 h |
 | ⭐ **Niveaux et XP** | XP en discutant et en vocal, rôles débloqués, T'Coins à chaque niveau |
 | 🎂 **Anniversaires** | Annonce le jour J et rôle d'anniversaire, sur un seul serveur ou sur tous tes serveurs |
-| 🎄 **Calendrier de l'Avent** | Une case par jour du 1er au 24 décembre |
+| 🎄 **Calendrier de l'Avent** | Une case par jour du 1er au 24 décembre, récompense visible par toi seul |
 | 📊 **Sondages** | Jusqu'à 10 choix, vote anonyme par boutons, résultats en direct |
 | 💡 **Boîte à idées** | Idées des membres, votes 👍 / 👎, fil de discussion, réponse du staff en MP |
 
