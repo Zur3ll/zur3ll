@@ -8,10 +8,11 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.29.0-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-52-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.29.2-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-52-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🎭 **v1.29.1 et v1.29.2 — Rôles réservés** : un rôle du panneau de rôles-réactions peut être réservé aux membres qui ont déjà d'autres rôles, jusqu'à 5. Tu choisis si un seul de ces rôles suffit ou s'il les faut tous. Sans le bon rôle, le membre est poliment refusé. Réglage avec `/roles ajouter` ou `/roles condition`.
 - 📻 **v1.29.0 — Canal radio avec le créateur** : en message privé avec le bot, `/parler-au-createur` ouvre un canal radio. Tes messages sont transmis au créateur (📡 = bien reçu) et ses réponses t'arrivent au même endroit. Finis par « à vous » quand tu attends une réponse, et par « terminé » pour clôturer. Le canal se ferme tout seul après 48 h sans message, et rien n'est enregistré.
 - 🐛 **v1.28.1 — `/bug` et `/suggestion` en message privé** : tu peux maintenant les utiliser directement en MP avec le bot.
 - 🧹 **v1.28.0 — `/purge` pour vider un salon** : « Tout » recrée le salon à l'identique (nom, sujet, permissions, place) et efface absolument tous les messages, même les épinglés. « Messages récents » supprime jusqu'à 5 000 messages de moins de 14 jours sans toucher au salon. Un bouton de confirmation est toujours demandé avant d'agir.
@@ -59,7 +60,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | Module | Ce qu'il fait |
 |---|---|
 | 👋 **Arrivées & départs** | Messages de bienvenue et d'au revoir personnalisables |
-| 🎭 **Rôles-réactions** | Rôles avec réactions ou boutons |
+| 🎭 **Rôles-réactions** | Rôles avec réactions ou boutons, réservables aux membres qui ont déjà certains rôles |
 | 🎉 **Giveaways** | Lancer, terminer, relancer : ils continuent même après un redémarrage |
 | 🎯 **Parties d'airsoft** | Inscriptions par boutons, liste d'attente, rappels en MP, validation par le staff, lien de billetterie |
 | 💰 **Économie** | Monnaie « T'Coins », travail, classement, boutique avec liens et images, réponses publiques ou discrètes |
