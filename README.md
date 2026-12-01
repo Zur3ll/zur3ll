@@ -8,10 +8,11 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.26.3-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-50-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.27.0-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-50-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- ⚙️ **v1.27.0 — Logs des réglages du bot** : chaque changement fait dans `/config` est publié dans les logs, avec qui l'a fait, quel réglage et la valeur avant → après (ex : « 💰 Économie › réponses éphémères : ❌ non → ✅ oui »). À activer dans `/config` → Logs.
 - 💰 **v1.26.3 — Économie publique ou discrète** : choisis dans `/config` → Économie si les réponses de `/argent` et `/boutique voir` sont visibles par tous ou seulement par le membre. Les dons entre membres restent publics, pour que le bénéficiaire soit prévenu.
 - 🎄 **v1.26.2 — Calendrier de l'Avent discret** : en ouvrant une case, tu découvres ta récompense dans un message visible par toi seul. Plus d'annonce dans le salon, qui reste propre.
 - 🖼️ **v1.26.1 — La bannière de T'DA** : « Tango Delta Alpha » s'affiche en grand dans le message de présentation du bot, sur le serveur et en message privé.
@@ -45,7 +46,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🛡️ **Protection** | Anti-raid, anti-invitations avec salons autorisés, verrouillage du serveur, bilan de sécurité hebdomadaire noté sur 100 |
 | 🔨 **Modération** | `/warn`, `/mute`, `/kick`, `/ban` temporaire, `/clear`… casier des sanctions et échelle automatique |
 | 🚫 **Mots interdits** | Supprime les messages contenant les mots choisis, même déguisés |
-| 📜 **Logs** | 15 catégories : messages, membres, rôles, invitations, AutoMod, vocal… |
+| 📜 **Logs** | Messages, membres, rôles, invitations, AutoMod, vocal… et chaque changement fait dans `/config` |
 | 📖 **Règlement** | Règlement en sections, validé par un bouton qui donne un rôle |
 | 🎫 **Tickets** | Tickets par sujet avec formulaires, prise en charge, priorité, ajout de membres |
 | 📅 **Absences du staff** | Formulaire d'absence, validation par les responsables, retour annoncé |
