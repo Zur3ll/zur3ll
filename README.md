@@ -8,10 +8,12 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.28.0-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-51-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.29.0-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-52-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 📻 **v1.29.0 — Canal radio avec le créateur** : en message privé avec le bot, `/parler-au-createur` ouvre un canal radio. Tes messages sont transmis au créateur (📡 = bien reçu) et ses réponses t'arrivent au même endroit. Finis par « à vous » quand tu attends une réponse, et par « terminé » pour clôturer. Le canal se ferme tout seul après 48 h sans message, et rien n'est enregistré.
+- 🐛 **v1.28.1 — `/bug` et `/suggestion` en message privé** : tu peux maintenant les utiliser directement en MP avec le bot.
 - 🧹 **v1.28.0 — `/purge` pour vider un salon** : « Tout » recrée le salon à l'identique (nom, sujet, permissions, place) et efface absolument tous les messages, même les épinglés. « Messages récents » supprime jusqu'à 5 000 messages de moins de 14 jours sans toucher au salon. Un bouton de confirmation est toujours demandé avant d'agir.
 - ⚙️ **v1.27.0 — Logs des réglages du bot** : chaque changement fait dans `/config` est publié dans les logs, avec qui l'a fait, quel réglage et la valeur avant → après (ex : « 💰 Économie › réponses éphémères : ❌ non → ✅ oui »). À activer dans `/config` → Logs.
 - 💰 **v1.26.3 — Économie publique ou discrète** : choisis dans `/config` → Économie si les réponses de `/argent` et `/boutique voir` sont visibles par tous ou seulement par le membre. Les dons entre membres restent publics, pour que le bénéficiaire soit prévenu.
@@ -99,7 +101,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 3. Tape `/config`, choisis une catégorie et règle les modules que tu veux.
 4. `/aide` affiche toutes les commandes.
 
-Une question ou un bug ? Utilise `/bug` ou `/suggestion`, ou viens sur le [serveur support](https://discord.gg/DMF2hAPzBW).
+Une question ou un bug ? Utilise `/bug` ou `/suggestion` (aussi en MP avec le bot), parle directement au créateur avec `/parler-au-createur` en MP, ou viens sur le [serveur support](https://discord.gg/DMF2hAPzBW).
 
 ---
 
