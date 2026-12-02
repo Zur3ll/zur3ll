@@ -8,11 +8,11 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.29.5-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-52-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.29.6-blue) ![Modules](https://img.shields.io/badge/modules-30-orange) ![Commandes](https://img.shields.io/badge/commandes-52-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
-- 💡 **v1.29.5 — Ménage dans la boîte à idées** : un bouton 🗑️ Supprimer, réservé au staff, efface une suggestion avec ses votes et son fil de discussion, après confirmation.
+- 💡 **v1.29.5 et v1.29.6 — Boîte à idées mieux rangée** : un bouton 🗑️ Supprimer, réservé au staff, efface une suggestion avec ses votes et son fil de discussion, après confirmation. Et quand le staff accepte ou refuse une idée, le panneau « Proposer une idée » redescend tout en bas du salon, toujours facile à trouver.
 - 🎫 **v1.29.4 — Tickets fermés, pas supprimés** : fermer un ticket ne l'efface plus. Le membre n'y a plus accès, et le staff peut 🔓 le réouvrir, 📝 le transcrire (dans les logs et en MP à l'auteur) ou 🗑️ le supprimer. Un ticket n'est jamais supprimé sans être transcrit d'abord.
 - 🙈 **v1.29.3 — Logs plus propres** : choisis des salons ignorés dans `/config` → Logs. Leurs messages, leur vocal et leurs modifications ne sont plus journalisés (une catégorie ignorée couvre tous ses salons). Et les compteurs du bot ne remplissent plus les logs à chaque mise à jour.
 - 🎭 **v1.29.1 et v1.29.2 — Rôles réservés** : un rôle du panneau de rôles-réactions peut être réservé aux membres qui ont déjà d'autres rôles, jusqu'à 5. Tu choisis si un seul de ces rôles suffit ou s'il les faut tous. Sans le bon rôle, le membre est poliment refusé. Réglage avec `/roles ajouter` ou `/roles condition`.
