@@ -8,11 +8,11 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.30.2-blue) ![Modules](https://img.shields.io/badge/modules-31-orange) ![Commandes](https://img.shields.io/badge/commandes-53-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.30.3-blue) ![Modules](https://img.shields.io/badge/modules-31-orange) ![Commandes](https://img.shields.io/badge/commandes-53-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
-- 📦 **v1.30.2 — Archives des tickets** : un ticket fermé peut maintenant être 📦 archivé (bouton ou `/ticket archiver`). Il part dans la catégorie des archives choisie dans `/config` → Tickets, et passe en lecture seule : plus personne ne peut y écrire ni le réouvrir. Le staff peut toujours le transcrire ou le supprimer.
+- 📦 **v1.30.2 et v1.30.3 — Archives des tickets** : un ticket fermé peut maintenant être 📦 archivé (bouton ou `/ticket archiver`). Il part dans la catégorie des archives choisie dans `/config` → Tickets, et passe en lecture seule : plus personne ne peut y écrire ni le réouvrir. Le staff peut toujours le transcrire ou le supprimer. L'archivage est aussi plus fiable : le bot garde ses droits sur le salon et prévient clairement si quelque chose bloque.
 - 📋 **v1.30.0 et v1.30.1 — Convocations** : `/convocation staff` ou `/convocation generale` convoque des membres (réunion, entretien, partie…), un par un ou tout un rôle d'un clic. En public (message dans un salon + MP) ou en privé (MP seulement). Chacun répond ✅ Reçu ou Indisponible avec son motif et une autre disponibilité, et la liste des réponses se met à jour en direct. Les convocations générales ont leur propre salon.
 - 💡 **v1.29.5 et v1.29.6 — Boîte à idées mieux rangée** : un bouton 🗑️ Supprimer, réservé au staff, efface une suggestion avec ses votes et son fil de discussion, après confirmation. Et quand le staff accepte ou refuse une idée, le panneau « Proposer une idée » redescend tout en bas du salon, toujours facile à trouver.
 - 🎫 **v1.29.4 — Tickets fermés, pas supprimés** : fermer un ticket ne l'efface plus. Le membre n'y a plus accès, et le staff peut 🔓 le réouvrir, 📝 le transcrire (dans les logs et en MP à l'auteur) ou 🗑️ le supprimer. Un ticket n'est jamais supprimé sans être transcrit d'abord.
