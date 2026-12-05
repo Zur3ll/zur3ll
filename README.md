@@ -8,10 +8,11 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.30.4-blue) ![Modules](https://img.shields.io/badge/modules-31-orange) ![Commandes](https://img.shields.io/badge/commandes-53-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.31.0-blue) ![Modules](https://img.shields.io/badge/modules-32-orange) ![Commandes](https://img.shields.io/badge/commandes-54-green) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🧭 **v1.31.0 — Gestion du staff** : un nouveau module pour organiser ton équipe. Choisis tes grades et tes équipes dans `/config` → Staff, puis `/staff organigramme`, `/staff liste` et `/staff profil` montrent qui encadre qui et la fiche de chacun. Arrivées, promotions, équipes et départs se gèrent avec `/staff`, et tout est noté dans le journal du staff. Personne ne peut modifier sa propre fiche ni celle d'un grade égal ou supérieur. `/convocation staff` peut maintenant convoquer une équipe ou un grade entier.
 - 🛒 **v1.30.4 — Boutique en vitrine** : avec `/boutique panneau`, le staff affiche toute la boutique dans un salon, avec un bouton 🛒 Commander sous chaque article. Le membre voit le prix et son solde, confirme, et c'est acheté. Le panneau se met à jour tout seul quand un article change ou est épuisé.
 - 📦 **v1.30.2 et v1.30.3 — Archives des tickets** : un ticket fermé peut maintenant être 📦 archivé (bouton ou `/ticket archiver`). Il part dans la catégorie des archives choisie dans `/config` → Tickets, et passe en lecture seule : plus personne ne peut y écrire ni le réouvrir. Le staff peut toujours le transcrire ou le supprimer. L'archivage est aussi plus fiable : le bot garde ses droits sur le salon et prévient clairement si quelque chose bloque.
 - 📋 **v1.30.0 et v1.30.1 — Convocations** : `/convocation staff` ou `/convocation generale` convoque des membres (réunion, entretien, partie…), un par un ou tout un rôle d'un clic. En public (message dans un salon + MP) ou en privé (MP seulement). Chacun répond ✅ Reçu ou Indisponible avec son motif et une autre disponibilité, et la liste des réponses se met à jour en direct. Les convocations générales ont leur propre salon.
@@ -60,6 +61,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 📖 **Règlement** | Règlement en sections, validé par un bouton qui donne un rôle |
 | 🎫 **Tickets** | Tickets par sujet avec formulaires, prise en charge, priorité, ajout de membres, réouverture, transcription et archives en lecture seule |
 | 📅 **Absences du staff** | Formulaire d'absence, validation par les responsables, retour annoncé |
+| 🧭 **Gestion du staff** | Grades, équipes, organigramme, fiches de chacun, arrivées, promotions et départs avec journal |
 | 📋 **Convocations** | Convoquer le staff ou les membres, en public ou en MP, réponses Reçu / Indisponible suivies en direct |
 
 ### 🎉 Communauté et animation
