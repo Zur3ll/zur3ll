@@ -8,11 +8,11 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.32.0-blue) ![Modules](https://img.shields.io/badge/modules-33-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.32.5-blue) ![Modules](https://img.shields.io/badge/modules-33-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
-- 🌍 **v1.32.0 — T'DA parle anglais** : le bot parle maintenant français et anglais. Il reste en français par défaut, et sur un serveur communauté il suit sa langue principale. Le staff peut aussi choisir avec `/language`. Les descriptions de toutes les commandes, `/aide`, les réponses « Copy that. / Negative. » et les messages d'erreur sont déjà traduits ; les autres modules suivront dans les prochains patchs.
+- 🌍 **v1.32.0 à v1.32.5 — T'DA parle anglais** : tout le bot est maintenant en français et en anglais : réponses, boutons, panneaux, `/config`, logs, messages privés, dates et messages par défaut. Il reste en français par défaut, suit la langue principale d'un serveur communauté, et le staff peut choisir avec `/language`. Les commandes ont aussi un nom anglais (`/money`, `/shop`, `/help`…) pour ceux dont Discord est en anglais, et les notes de mise à jour comme les annonces automatiques partent dans la langue de chaque serveur.
 - 🧭 **v1.31.0 — Gestion du staff** : un nouveau module pour organiser ton équipe. Choisis tes grades et tes équipes dans `/config` → Staff, puis `/staff organigramme`, `/staff liste` et `/staff profil` montrent qui encadre qui et la fiche de chacun. Arrivées, promotions, équipes et départs se gèrent avec `/staff`, et tout est noté dans le journal du staff. Personne ne peut modifier sa propre fiche ni celle d'un grade égal ou supérieur. `/convocation staff` peut maintenant convoquer une équipe ou un grade entier.
 - 🛒 **v1.30.4 — Boutique en vitrine** : avec `/boutique panneau`, le staff affiche toute la boutique dans un salon, avec un bouton 🛒 Commander sous chaque article. Le membre voit le prix et son solde, confirme, et c'est acheté. Le panneau se met à jour tout seul quand un article change ou est épuisé.
 - 📦 **v1.30.2 et v1.30.3 — Archives des tickets** : un ticket fermé peut maintenant être 📦 archivé (bouton ou `/ticket archiver`). Il part dans la catégorie des archives choisie dans `/config` → Tickets, et passe en lecture seule : plus personne ne peut y écrire ni le réouvrir. Le staff peut toujours le transcrire ou le supprimer. L'archivage est aussi plus fiable : le bot garde ses droits sur le salon et prévient clairement si quelque chose bloque.
@@ -99,7 +99,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 💤 **Système AFK** | Déplace les membres inactifs en vocal, `/afk` pour y aller soi-même |
 | 🎵 **Musique** | SoundCloud, Spotify, YouTube, Apple Music, file d'attente, boucle, volume |
 | 🌍 **Traduction** | `/traduire` ou clic droit sur un message |
-| 🗣️ **Langue du bot** | Français ou anglais, au choix avec `/language` ou selon la langue de la communauté |
+| 🗣️ **Langue du bot** | Tout le bot en français ou en anglais (noms des commandes compris), au choix avec `/language` ou selon la langue de la communauté |
 | 🤖 **Assistant IA** | T'DA répond à tes questions avec sa voix de radio, et peut préparer une sanction (avec confirmation) |
 | 🔢 **Compteurs** | Membres, personnes en ligne, boosts, parties créées… ou compteurs personnalisés |
 | 📈 **Statistiques** | Graphiques d'activité, classements, bilan hebdomadaire, option pour ne pas être compté |
