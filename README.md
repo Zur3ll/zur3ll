@@ -8,10 +8,11 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.32.6-blue) ![Modules](https://img.shields.io/badge/modules-33-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.32.7-blue) ![Modules](https://img.shields.io/badge/modules-33-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 📊 **v1.32.7 — Statut du bot élargi** : le statut de T'DA affiche maintenant les membres et les personnes en ligne de tous les serveurs où il est présent, mis à jour toutes les 2 minutes.
 - 🌍 **v1.32.0 à v1.32.6 — T'DA parle anglais** : tout le bot est maintenant en français et en anglais : réponses, boutons, panneaux, `/config`, logs, messages privés, dates et messages par défaut. Il reste en français par défaut, suit la langue principale d'un serveur communauté, et le staff peut choisir avec `/language`. Les commandes ont aussi un nom anglais (`/money`, `/shop`, `/help`…) pour ceux dont Discord est en anglais, et les notes de mise à jour comme les annonces automatiques partent dans la langue de chaque serveur. Même la présentation du bot à son arrivée est bilingue, en deux cadres de même largeur.
 - 🧭 **v1.31.0 — Gestion du staff** : un nouveau module pour organiser ton équipe. Choisis tes grades et tes équipes dans `/config` → Staff, puis `/staff organigramme`, `/staff liste` et `/staff profil` montrent qui encadre qui et la fiche de chacun. Arrivées, promotions, équipes et départs se gèrent avec `/staff`, et tout est noté dans le journal du staff. Personne ne peut modifier sa propre fiche ni celle d'un grade égal ou supérieur. `/convocation staff` peut maintenant convoquer une équipe ou un grade entier.
 - 🛒 **v1.30.4 — Boutique en vitrine** : avec `/boutique panneau`, le staff affiche toute la boutique dans un salon, avec un bouton 🛒 Commander sous chaque article. Le membre voit le prix et son solde, confirme, et c'est acheté. Le panneau se met à jour tout seul quand un article change ou est épuisé.
