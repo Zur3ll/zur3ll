@@ -89,7 +89,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 |---|---|
 | 🟣 **Lives Twitch** | Annonce automatique quand un streamer passe en live, rôle « en live » pour les membres qui streament |
 | 📺 **Annonces YouTube** | Nouvelles vidéos et Shorts annoncés avec le lecteur intégré |
-| 🌐 **Réseaux sociaux** | Panneau avec un bouton par réseau (25 au choix) jusqu'à 10 boutons personnalisés et une fiche contact, mis à jour tout seul |
+| 🌐 **Réseaux sociaux** | Panneau avec un bouton par réseau (25 au choix), jusqu'à 10 boutons personnalisés et une fiche contact, mis à jour tout seul |
 | 📣 **Publicité interserveur** | `/pub` : ta pub diffusée chez les partenaires, validée avant publication, un salon par genre si tu veux |
 | 🎮 **Jeux gratuits** | Jeux offerts sur Epic Games, Steam et GOG |
 
