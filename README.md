@@ -8,10 +8,11 @@
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.32.7-blue) ![Modules](https://img.shields.io/badge/modules-33-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.32.8-blue) ![Modules](https://img.shields.io/badge/modules-33-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🌐 **v1.32.8 — 25 réseaux sociaux** : le panneau des réseaux accepte maintenant 25 réseaux au lieu de 8 : Twitch, Kick, Snapchat, Threads, Bluesky, Reddit, LinkedIn, WhatsApp, Telegram, Steam, Spotify, Ko-fi, Tipeee, Patreon, Linktree et d'autres. Un simple @pseudo suffit pour la plupart, et seuls les réseaux remplis s'affichent. Dans `/config`, ils sont rangés en 6 groupes.
 - 📊 **v1.32.7 — Statut du bot élargi** : le statut de T'DA affiche maintenant les membres et les personnes en ligne de tous les serveurs où il est présent, mis à jour toutes les 2 minutes.
 - 🌍 **v1.32.0 à v1.32.6 — T'DA parle anglais** : tout le bot est maintenant en français et en anglais : réponses, boutons, panneaux, `/config`, logs, messages privés, dates et messages par défaut. Il reste en français par défaut, suit la langue principale d'un serveur communauté, et le staff peut choisir avec `/language`. Les commandes ont aussi un nom anglais (`/money`, `/shop`, `/help`…) pour ceux dont Discord est en anglais, et les notes de mise à jour comme les annonces automatiques partent dans la langue de chaque serveur. Même la présentation du bot à son arrivée est bilingue, en deux cadres de même largeur.
 - 🧭 **v1.31.0 — Gestion du staff** : un nouveau module pour organiser ton équipe. Choisis tes grades et tes équipes dans `/config` → Staff, puis `/staff organigramme`, `/staff liste` et `/staff profil` montrent qui encadre qui et la fiche de chacun. Arrivées, promotions, équipes et départs se gèrent avec `/staff`, et tout est noté dans le journal du staff. Personne ne peut modifier sa propre fiche ni celle d'un grade égal ou supérieur. `/convocation staff` peut maintenant convoquer une équipe ou un grade entier.
@@ -42,7 +43,7 @@
 - 🛠️ **v1.21.3 — Dépannage sans blocage** : le créateur du bot n'est plus visé par les sanctions, la protection automatique et les délais d'attente du bot. Il peut donc intervenir et dépanner ton serveur à tout moment. Les administrateurs gardent tous les outils de Discord.
 - 🎂 **v1.21.2 — Anniversaires partagés** : avec l'option `partout`, ton anniversaire est souhaité sur tous tes serveurs, sans le réenregistrer. Ton âge n'est jamais partagé.
 - 📣 **Publicité interserveur** : ta pub diffusée sur les serveurs partenaires, selon leurs genres (communautaire, gaming, airsoft)
-- 🌐 **Réseaux sociaux** : un panneau avec un bouton par réseau (Instagram, TikTok, YouTube, X, avis Google…)
+- 🌐 **Réseaux sociaux** : un panneau avec un bouton par réseau (25 réseaux : Instagram, TikTok, YouTube, Twitch, Snapchat, Discord, Ko-fi, avis Google…)
 - 💤 **Système AFK** : les membres inactifs en vocal sont déplacés dans le salon AFK, et reviennent tout seuls
 - 🎁 **QR codes de récompense** : des T'Coins à gagner en scannant un code, par exemple à la fin d'une partie
 - 💡 **Boîte à idées** : les membres proposent, votent et reçoivent la réponse du staff
@@ -88,7 +89,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 |---|---|
 | 🟣 **Lives Twitch** | Annonce automatique quand un streamer passe en live, rôle « en live » pour les membres qui streament |
 | 📺 **Annonces YouTube** | Nouvelles vidéos et Shorts annoncés avec le lecteur intégré |
-| 🌐 **Réseaux sociaux** | Panneau avec un bouton par réseau, mis à jour tout seul |
+| 🌐 **Réseaux sociaux** | Panneau avec un bouton par réseau (25 au choix), mis à jour tout seul |
 | 📣 **Publicité interserveur** | `/pub` : ta pub diffusée chez les partenaires, validée avant publication, un salon par genre si tu veux |
 | 🎮 **Jeux gratuits** | Jeux offerts sur Epic Games, Steam et GOG |
 
