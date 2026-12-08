@@ -9,11 +9,11 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.37.0-blue) ![Site](https://img.shields.io/badge/site-1.4.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-34-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.38.0-blue) ![Site](https://img.shields.io/badge/site-1.5.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-34-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
-- ✏️ **v1.36.0 et v1.37.0 — Le dashboard devient modifiable** : sur [tdabot.fr/dashboard](https://tdabot.fr/dashboard), tu règles maintenant ton serveur depuis le site : arrivées et départs, réseaux sociaux, niveaux (avec les rôles de récompense), économie, modération, protection, logs, staff, absences, convocations et tickets. La langue du bot se choisit en haut de la page, et le panneau des réseaux peut être envoyé dans un salon. Le bot vérifie chaque modification (droit « Gérer le serveur », salons, rôles) et le site dit quoi corriger si une valeur ne va pas.
+- ✏️ **v1.36.0 à v1.38.0 — Tout se règle depuis le dashboard** : sur [tdabot.fr/dashboard](https://tdabot.fr/dashboard), **tous les modules** du bot se règlent maintenant depuis le site, comme avec `/config` : arrivées, réseaux sociaux, niveaux, économie, modération, logs, staff, tickets, parties, giveaways, lives Twitch, YouTube, musique, assistant IA, statistiques… La **boutique** aussi : ajoute, modifie ou retire des articles (prix, rôle, stock, lien, image) et envoie son panneau dans un salon. La langue du bot se choisit en haut de la page. Le bot vérifie chaque modification (droit « Gérer le serveur », salons, rôles) et le site dit quoi corriger si une valeur ne va pas.
 - ✉️ **v1.35.0 — Contact, nouveautés et maintenance** : le site a un formulaire de [contact](https://tdabot.fr/contact) qui arrive directement au créateur, une page [Nouveautés](https://tdabot.fr/nouveautes) avec l'historique de toutes les mises à jour, et un bandeau qui prévient des maintenances. Nouveau menu, pied de page avec les mentions légales, et la session du dashboard se ferme après 10 minutes d'inactivité.
 - 🖥️ **v1.34.0 à v1.34.2 — Le dashboard ouvre ses portes** : connecte-toi avec Discord sur [tdabot.fr/dashboard](https://tdabot.fr/dashboard) pour voir tes serveurs et un résumé de tous les réglages du bot. Le bot vérifie lui-même que tu as le droit « Gérer le serveur ». La page Statut affiche aussi le motif de chaque coupure (mise à jour, maintenance, redémarrage ou incident).
 - 🌐 **v1.33.0 — T'DA Bot a son site** : [tdabot.fr](https://tdabot.fr) présente le bot et ses CGU en français et en anglais, avec son statut en direct : en ligne ou non, version, serveurs, membres, latence et disponibilité sur 90 jours. Un bouton **Site** apparaît dans le message de présentation du bot.
@@ -110,7 +110,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🗣️ **Langue du bot** | Tout le bot en français ou en anglais (noms des commandes compris), au choix avec `/language` ou selon la langue de la communauté |
 | 🤖 **Assistant IA** | T'DA répond à tes questions avec sa voix de radio, et peut préparer une sanction (avec confirmation) |
 | 🔢 **Compteurs** | Membres, personnes en ligne, boosts, parties créées… ou compteurs personnalisés |
-| 🖥️ **Site et dashboard** | [tdabot.fr](https://tdabot.fr) : statut en direct, historique des nouveautés, contact, et dashboard pour régler le bot depuis le navigateur |
+| 🖥️ **Site et dashboard** | [tdabot.fr](https://tdabot.fr) : statut en direct, historique des nouveautés, contact, et dashboard pour régler tous les modules et la boutique depuis le navigateur |
 | 📈 **Statistiques** | Graphiques d'activité, classements, bilan hebdomadaire, option pour ne pas être compté |
 
 🔒 **Données personnelles** : avec `/mes-donnees`, chacun peut voir, télécharger ou faire supprimer ses données (RGPD).
