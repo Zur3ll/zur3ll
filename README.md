@@ -6,12 +6,17 @@
 
 [![Ajouter T'DA Bot](https://img.shields.io/badge/Ajouter%20T'DA%20Bot-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/oauth2/authorize?client_id=1561021606036504667&permissions=8&scope=bot+applications.commands)
 [![Serveur support](https://img.shields.io/badge/Serveur%20support-2B2D31?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DMF2hAPzBW)
+[![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.32.9-blue) ![Modules](https://img.shields.io/badge/modules-33-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.37.0-blue) ![Modules](https://img.shields.io/badge/modules-34-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- ✏️ **v1.36.0 et v1.37.0 — Le dashboard devient modifiable** : sur [tdabot.fr/dashboard](https://tdabot.fr/dashboard), tu règles maintenant ton serveur depuis le site : arrivées et départs, réseaux sociaux, niveaux (avec les rôles de récompense), économie, modération, protection, logs, staff, absences, convocations et tickets. La langue du bot se choisit en haut de la page, et le panneau des réseaux peut être envoyé dans un salon. Le bot vérifie chaque modification (droit « Gérer le serveur », salons, rôles) et le site dit quoi corriger si une valeur ne va pas.
+- ✉️ **v1.35.0 — Contact, nouveautés et maintenance** : le site a un formulaire de [contact](https://tdabot.fr/contact) qui arrive directement au créateur, une page [Nouveautés](https://tdabot.fr/nouveautes) avec l'historique de toutes les mises à jour, et un bandeau qui prévient des maintenances. Nouveau menu, pied de page avec les mentions légales, et la session du dashboard se ferme après 10 minutes d'inactivité.
+- 🖥️ **v1.34.0 à v1.34.2 — Le dashboard ouvre ses portes** : connecte-toi avec Discord sur [tdabot.fr/dashboard](https://tdabot.fr/dashboard) pour voir tes serveurs et un résumé de tous les réglages du bot. Le bot vérifie lui-même que tu as le droit « Gérer le serveur ». La page Statut affiche aussi le motif de chaque coupure (mise à jour, maintenance, redémarrage ou incident).
+- 🌐 **v1.33.0 — T'DA Bot a son site** : [tdabot.fr](https://tdabot.fr) présente le bot et ses CGU en français et en anglais, avec son statut en direct : en ligne ou non, version, serveurs, membres, latence et disponibilité sur 90 jours. Un bouton **Site** apparaît dans le message de présentation du bot.
 - 📢 **v1.32.9 — Notes de mise à jour publiques** : avec la nouvelle option `publier` de `/nouveautes`, le staff peut poster une note de mise à jour dans le salon, visible par tout le monde. Sans elle, la note reste visible seulement par toi.
 - 🌐 **v1.32.8 et v1.32.9 — 25 réseaux sociaux, boutons perso et fiche contact** : le panneau des réseaux accepte maintenant 25 réseaux au lieu de 8 : Twitch, Kick, Snapchat, Threads, Bluesky, Reddit, LinkedIn, WhatsApp, Telegram, Steam, Spotify, Ko-fi, Tipeee, Patreon, Linktree et d'autres. Un simple @pseudo suffit pour la plupart, et seuls les réseaux remplis s'affichent. Dans `/config`, ils sont rangés en 6 groupes. Tu peux aussi ajouter jusqu'à 10 boutons personnalisés avec l'émoji, le texte et le lien de ton choix (réservation, règlement, site d'un partenaire…), et un bouton « Contact » qui ouvre une fiche privée avec ton e-mail, ton téléphone, ton adresse et les infos de ton choix. Une adresse e-mail tapée à la place d'un lien est maintenant refusée avec un message clair.
 - 📊 **v1.32.7 — Statut du bot élargi** : le statut de T'DA affiche maintenant les membres et les personnes en ligne de tous les serveurs où il est présent, mis à jour toutes les 2 minutes.
@@ -105,6 +110,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🗣️ **Langue du bot** | Tout le bot en français ou en anglais (noms des commandes compris), au choix avec `/language` ou selon la langue de la communauté |
 | 🤖 **Assistant IA** | T'DA répond à tes questions avec sa voix de radio, et peut préparer une sanction (avec confirmation) |
 | 🔢 **Compteurs** | Membres, personnes en ligne, boosts, parties créées… ou compteurs personnalisés |
+| 🖥️ **Site et dashboard** | [tdabot.fr](https://tdabot.fr) : statut en direct, historique des nouveautés, contact, et dashboard pour régler le bot depuis le navigateur |
 | 📈 **Statistiques** | Graphiques d'activité, classements, bilan hebdomadaire, option pour ne pas être compté |
 
 🔒 **Données personnelles** : avec `/mes-donnees`, chacun peut voir, télécharger ou faire supprimer ses données (RGPD).
@@ -113,7 +119,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 
 1. Clique sur **Ajouter T'DA Bot** ci-dessus et choisis ton serveur.
 2. Place le rôle du bot **tout en haut** de la liste des rôles.
-3. Tape `/config`, choisis une catégorie et règle les modules que tu veux.
+3. Tape `/config`, choisis une catégorie et règle les modules que tu veux, ou fais-le depuis le [dashboard](https://tdabot.fr/dashboard).
 4. `/aide` affiche toutes les commandes.
 
 Une question ou un bug ? Utilise `/bug` ou `/suggestion` (aussi en MP avec le bot), parle directement au créateur avec `/parler-au-createur` en MP, ou viens sur le [serveur support](https://discord.gg/DMF2hAPzBW).
