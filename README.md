@@ -9,7 +9,7 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://claude.ai/artifact/Kuu5bTcFg4PjidR97959di)
 
-![Version](https://img.shields.io/badge/version-1.37.0-blue) ![Modules](https://img.shields.io/badge/modules-34-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.37.0-blue) ![Site](https://img.shields.io/badge/site-1.4.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-34-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
