@@ -9,10 +9,11 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.40.0-blue) ![Site](https://img.shields.io/badge/site-1.7.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-34-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.41.0-blue) ![Site](https://img.shields.io/badge/site-1.8.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-34-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 💬 **v1.41.0 — Tchat avec le créateur** : depuis la page d'un serveur que tu gères sur le [dashboard](https://tdabot.fr/dashboard), écris directement au créateur du bot et retrouve ses réponses dans la conversation. Supprimer tes données avec `/mes-donnees` efface aussi ton compte du dashboard et tes conversations sur le site.
 - ✏️ **v1.36.0 à v1.40.0 — Tout se règle depuis le dashboard** : sur [tdabot.fr/dashboard](https://tdabot.fr/dashboard), **tous les modules** du bot se règlent maintenant depuis le site, comme avec `/config` : arrivées, réseaux sociaux, niveaux, économie, modération, logs, staff, tickets, parties, giveaways, lives Twitch, YouTube, musique, assistant IA, statistiques… La **boutique** aussi : ajoute, modifie ou retire des articles (prix, rôle, stock, lien, image) et envoie son panneau dans un salon. Depuis la v1.40.0, tu écris aussi ton **règlement** (sections à réordonner, mis à jour tout seul une fois envoyé), tes **fiches du staff**, tes **types de tickets** avec leurs formulaires, ta **pub interserveur** et tes **compteurs**, et tu envoies les panneaux (absences, suggestions, tickets, règlement) dans un salon. La langue du bot se choisit en haut de la page. Le bot vérifie chaque modification (droit « Gérer le serveur », salons, rôles) et le site dit quoi corriger si une valeur ne va pas.
 - 🎟️ **v1.39.0 — Tirage de Noël** : le 24 décembre, la case du calendrier de l'Avent donne un code personnel. Avec `/code`, le membre s'inscrit au tirage jusqu'à 23 h 59. À la date choisie, le bot tire les gagnants, les annonce et leur envoie un MP pour choisir leur carte cadeau. Les 24 cases (argent, rôle, message), la date du tirage, le nombre de gagnants et le lot se règlent sur le site.
 - ✉️ **v1.35.0 — Contact, nouveautés et maintenance** : le site a un formulaire de [contact](https://tdabot.fr/contact) qui arrive directement au créateur, une page [Nouveautés](https://tdabot.fr/nouveautes) avec l'historique de toutes les mises à jour, et un bandeau qui prévient des maintenances. Nouveau menu, pied de page avec les mentions légales, et la session du dashboard se ferme après 10 minutes d'inactivité.
@@ -111,7 +112,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🗣️ **Langue du bot** | Tout le bot en français ou en anglais (noms des commandes compris), au choix avec `/language` ou selon la langue de la communauté |
 | 🤖 **Assistant IA** | T'DA répond à tes questions avec sa voix de radio, et peut préparer une sanction (avec confirmation) |
 | 🔢 **Compteurs** | Membres, personnes en ligne, boosts, parties créées… ou compteurs personnalisés |
-| 🖥️ **Site et dashboard** | [tdabot.fr](https://tdabot.fr) : statut en direct, historique des nouveautés, contact, et dashboard pour régler tous les modules et la boutique depuis le navigateur |
+| 🖥️ **Site et dashboard** | [tdabot.fr](https://tdabot.fr) : statut en direct, historique des nouveautés, contact, tchat avec le créateur, et dashboard pour régler tous les modules et la boutique depuis le navigateur |
 | 📈 **Statistiques** | Graphiques d'activité, classements, bilan hebdomadaire, option pour ne pas être compté |
 
 🔒 **Données personnelles** : avec `/mes-donnees`, chacun peut voir, télécharger ou faire supprimer ses données (RGPD).
