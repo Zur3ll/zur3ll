@@ -9,10 +9,16 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.41.0-blue) ![Site](https://img.shields.io/badge/site-1.8.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-34-orange) ![Commandes](https://img.shields.io/badge/commandes-55-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.48.0-blue) ![Site](https://img.shields.io/badge/site-1.14.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 👥 **v1.48.0 — Membres et animations sur le site** : dans le [dashboard](https://tdabot.fr/dashboard), cherche un membre et ouvre sa fiche (casier, indice de confiance, rôles). Tu peux l'avertir, l'exclure, l'expulser, le bannir ou le débannir, changer son pseudo, gérer ses rôles, son XP et son argent, ou ajouter une note privée. Tu peux aussi lancer un giveaway, un sondage ou une partie d'airsoft avec toutes les options des commandes. Chaque action demande la même permission Discord que sa commande.
+- 👤 **v1.47.0 et v1.47.1 — Ton profil sur le site** : clique sur ton pseudo dans le dashboard pour voir tes infos Discord, tes serveurs et tes rôles, ton indice de confiance avec le barème, ton anniversaire (privé, partout ou sur les serveurs choisis) et tes données (téléchargement, demande de suppression).
+- 🛡️ **v1.46.0 — Indice de confiance** : chaque membre a un indice sur 100, calculé à partir de ses sanctions et de la modération automatique des 12 derniers mois sur tous les serveurs du bot. Il s'affiche dans les logs d'arrivée, et `/utilisateur` montre le détail. C'est une aide pour le staff : le bot ne sanctionne jamais tout seul.
+- 🚫 **v1.45.0 — Blacklist** : en cas d'abus, le créateur du bot peut blacklister un compte. Le bot ignore alors ses commandes, boutons et réactions, et il ne peut plus se connecter au site. La personne est prévenue en MP avec la raison, tout comme les gestionnaires des serveurs où elle est.
+- 🎛️ **v1.43.0 et v1.44.0 — Nouveau dashboard** : barre de catégories à gauche, chiffres clés du serveur, recherche d'un module, interrupteur pour activer ou désactiver chaque module en un clic, et aperçu en direct de tes messages comme sur Discord. La connexion reste active 30 jours, et quand le créateur te répond dans le tchat, le bot te prévient en MP.
+- 🔞 **v1.42.0 — Assistant IA réservé aux 18 ans et plus** : avant sa première question, chaque membre est prévenu qu'il parle à une IA et confirme son âge d'un bouton. Chaque serveur peut aussi réserver l'assistant à certains rôles.
 - 💬 **v1.41.0 — Tchat avec le créateur** : depuis la page d'un serveur que tu gères sur le [dashboard](https://tdabot.fr/dashboard), écris directement au créateur du bot et retrouve ses réponses dans la conversation. Supprimer tes données avec `/mes-donnees` efface aussi ton compte du dashboard et tes conversations sur le site.
 - ✏️ **v1.36.0 à v1.40.0 — Tout se règle depuis le dashboard** : sur [tdabot.fr/dashboard](https://tdabot.fr/dashboard), **tous les modules** du bot se règlent maintenant depuis le site, comme avec `/config` : arrivées, réseaux sociaux, niveaux, économie, modération, logs, staff, tickets, parties, giveaways, lives Twitch, YouTube, musique, assistant IA, statistiques… La **boutique** aussi : ajoute, modifie ou retire des articles (prix, rôle, stock, lien, image) et envoie son panneau dans un salon. Depuis la v1.40.0, tu écris aussi ton **règlement** (sections à réordonner, mis à jour tout seul une fois envoyé), tes **fiches du staff**, tes **types de tickets** avec leurs formulaires, ta **pub interserveur** et tes **compteurs**, et tu envoies les panneaux (absences, suggestions, tickets, règlement) dans un salon. La langue du bot se choisit en haut de la page. Le bot vérifie chaque modification (droit « Gérer le serveur », salons, rôles) et le site dit quoi corriger si une valeur ne va pas.
 - 🎟️ **v1.39.0 — Tirage de Noël** : le 24 décembre, la case du calendrier de l'Avent donne un code personnel. Avec `/code`, le membre s'inscrit au tirage jusqu'à 23 h 59. À la date choisie, le bot tire les gagnants, les annonce et leur envoie un MP pour choisir leur carte cadeau. Les 24 cases (argent, rôle, message), la date du tirage, le nombre de gagnants et le lot se règlent sur le site.
@@ -67,6 +73,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 |---|---|
 | 🛡️ **Protection** | Anti-raid, anti-invitations avec salons autorisés, verrouillage du serveur, bilan de sécurité hebdomadaire noté sur 100 |
 | 🔨 **Modération** | `/warn`, `/mute`, `/kick`, `/ban` temporaire, `/clear`, `/purge`… casier des sanctions et échelle automatique |
+| 🛡️ **Indice de confiance** | Note sur 100 de chaque membre selon ses sanctions sur tous les serveurs du bot, affichée à l'arrivée et avec `/utilisateur` |
 | 🚫 **Mots interdits** | Supprime les messages contenant les mots choisis, même déguisés |
 | 📜 **Logs** | Messages, membres, rôles, invitations, AutoMod, vocal… et chaque changement fait dans `/config`, avec des salons ignorés au choix |
 | 📖 **Règlement** | Règlement en sections, validé par un bouton qui donne un rôle |
@@ -110,9 +117,9 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🎵 **Musique** | SoundCloud, Spotify, YouTube, Apple Music, file d'attente, boucle, volume |
 | 🌍 **Traduction** | `/traduire` ou clic droit sur un message |
 | 🗣️ **Langue du bot** | Tout le bot en français ou en anglais (noms des commandes compris), au choix avec `/language` ou selon la langue de la communauté |
-| 🤖 **Assistant IA** | T'DA répond à tes questions avec sa voix de radio, et peut préparer une sanction (avec confirmation) |
+| 🤖 **Assistant IA** | T'DA répond à tes questions avec sa voix de radio, et peut préparer une sanction (avec confirmation). Réservé aux 18 ans et plus |
 | 🔢 **Compteurs** | Membres, personnes en ligne, boosts, parties créées… ou compteurs personnalisés |
-| 🖥️ **Site et dashboard** | [tdabot.fr](https://tdabot.fr) : statut en direct, historique des nouveautés, contact, tchat avec le créateur, et dashboard pour régler tous les modules et la boutique depuis le navigateur |
+| 🖥️ **Site et dashboard** | [tdabot.fr](https://tdabot.fr) : statut en direct, historique des nouveautés, contact, tchat avec le créateur, ton profil, et dashboard pour régler tous les modules et la boutique, gérer les membres et lancer des animations depuis le navigateur |
 | 📈 **Statistiques** | Graphiques d'activité, classements, bilan hebdomadaire, option pour ne pas être compté |
 
 🔒 **Données personnelles** : avec `/mes-donnees`, chacun peut voir, télécharger ou faire supprimer ses données (RGPD).
