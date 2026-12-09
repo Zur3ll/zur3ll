@@ -9,10 +9,11 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.48.0-blue) ![Site](https://img.shields.io/badge/site-1.14.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.49.0-blue) ![Site](https://img.shields.io/badge/site-1.15.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🏷️ **v1.49.0 — Panneaux de rôles sur le site** : dans le [dashboard](https://tdabot.fr/dashboard), module Rôles-réactions, crée un panneau en une fois (salon, titre, texte, couleur, image, boutons ou réactions, choix unique) avec tous ses rôles, et vois le résultat en direct avant de publier. Les panneaux déjà publiés, même ceux faits avec `/roles`, se modifient au même endroit. Les boutons peuvent aussi être gris, bleus, verts ou rouges.
 - 👥 **v1.48.0 — Membres et animations sur le site** : dans le [dashboard](https://tdabot.fr/dashboard), cherche un membre et ouvre sa fiche (casier, indice de confiance, rôles). Tu peux l'avertir, l'exclure, l'expulser, le bannir ou le débannir, changer son pseudo, gérer ses rôles, son XP et son argent, ou ajouter une note privée. Tu peux aussi lancer un giveaway, un sondage ou une partie d'airsoft avec toutes les options des commandes. Chaque action demande la même permission Discord que sa commande.
 - 👤 **v1.47.0 et v1.47.1 — Ton profil sur le site** : clique sur ton pseudo dans le dashboard pour voir tes infos Discord, tes serveurs et tes rôles, ton indice de confiance avec le barème, ton anniversaire (privé, partout ou sur les serveurs choisis) et tes données (téléchargement, demande de suppression).
 - 🛡️ **v1.46.0 — Indice de confiance** : chaque membre a un indice sur 100, calculé à partir de ses sanctions et de la modération automatique des 12 derniers mois sur tous les serveurs du bot. Il s'affiche dans les logs d'arrivée, et `/utilisateur` montre le détail. C'est une aide pour le staff : le bot ne sanctionne jamais tout seul.
@@ -87,7 +88,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | Module | Ce qu'il fait |
 |---|---|
 | 👋 **Arrivées & départs** | Messages de bienvenue et d'au revoir personnalisables |
-| 🎭 **Rôles-réactions** | Rôles avec réactions ou boutons, réservables aux membres qui ont déjà certains rôles |
+| 🎭 **Rôles-réactions** | Rôles avec réactions ou boutons de couleur, réservables aux membres qui ont déjà certains rôles, à créer et modifier aussi depuis le site |
 | 🎉 **Giveaways** | Lancer, terminer, relancer : ils continuent même après un redémarrage |
 | 🎯 **Parties d'airsoft** | Inscriptions par boutons, liste d'attente, rappels en MP, validation par le staff, lien de billetterie |
 | 💰 **Économie** | Monnaie « T'Coins », travail, classement, boutique avec liens, images et panneau « Commander », réponses publiques ou discrètes |
