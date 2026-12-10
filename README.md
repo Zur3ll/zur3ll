@@ -9,10 +9,11 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.49.0-blue) ![Site](https://img.shields.io/badge/site-1.15.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.50.0-blue) ![Site](https://img.shields.io/badge/site-1.16.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 📊 **v1.50.0 — Statistiques du serveur sur le site** : dans le [dashboard](https://tdabot.fr/dashboard), l'onglet 📊 Stats montre ton serveur en direct (mis à jour toutes les 15 secondes) et sur 7, 30 ou 90 jours : membres, vocal, boosts, courbes des messages, des arrivées et des départs, heures et jours les plus actifs, salons, membres les plus actifs, modération, tickets, répartition des rôles, top XP et top argent.
 - 🏷️ **v1.49.0 — Panneaux de rôles sur le site** : dans le [dashboard](https://tdabot.fr/dashboard), module Rôles-réactions, crée un panneau en une fois (salon, titre, texte, couleur, image, boutons ou réactions, choix unique) avec tous ses rôles, et vois le résultat en direct avant de publier. Les panneaux déjà publiés, même ceux faits avec `/roles`, se modifient au même endroit. Les boutons peuvent aussi être gris, bleus, verts ou rouges.
 - 👥 **v1.48.0 — Membres et animations sur le site** : dans le [dashboard](https://tdabot.fr/dashboard), cherche un membre et ouvre sa fiche (casier, indice de confiance, rôles). Tu peux l'avertir, l'exclure, l'expulser, le bannir ou le débannir, changer son pseudo, gérer ses rôles, son XP et son argent, ou ajouter une note privée. Tu peux aussi lancer un giveaway, un sondage ou une partie d'airsoft avec toutes les options des commandes. Chaque action demande la même permission Discord que sa commande.
 - 👤 **v1.47.0 et v1.47.1 — Ton profil sur le site** : clique sur ton pseudo dans le dashboard pour voir tes infos Discord, tes serveurs et tes rôles, ton indice de confiance avec le barème, ton anniversaire (privé, partout ou sur les serveurs choisis) et tes données (téléchargement, demande de suppression).
@@ -121,7 +122,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🤖 **Assistant IA** | T'DA répond à tes questions avec sa voix de radio, et peut préparer une sanction (avec confirmation). Réservé aux 18 ans et plus |
 | 🔢 **Compteurs** | Membres, personnes en ligne, boosts, parties créées… ou compteurs personnalisés |
 | 🖥️ **Site et dashboard** | [tdabot.fr](https://tdabot.fr) : statut en direct, historique des nouveautés, contact, tchat avec le créateur, ton profil, et dashboard pour régler tous les modules et la boutique, gérer les membres et lancer des animations depuis le navigateur |
-| 📈 **Statistiques** | Graphiques d'activité, classements, bilan hebdomadaire, option pour ne pas être compté |
+| 📈 **Statistiques** | Graphiques d'activité, classements, bilan hebdomadaire, statistiques en direct sur le site, option pour ne pas être compté |
 
 🔒 **Données personnelles** : avec `/mes-donnees`, chacun peut voir, télécharger ou faire supprimer ses données (RGPD).
 
