@@ -9,10 +9,12 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.50.0-blue) ![Site](https://img.shields.io/badge/site-1.16.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.52.0-blue) ![Site](https://img.shields.io/badge/site-1.16.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🚫 **v1.52.0 — Filtre de mots interdits plus malin** : une liste par défaut de 200 insultes, termes haineux et acronymes, en français et en anglais, est activée d'office (et désactivable). Le filtre reconnaît aussi les fautes, l'écriture phonétique, les chiffres et symboles à la place des lettres, les lettres répétées ou espacées, les mots collés et les lettres stylées. Une liste de mots autorisés évite les erreurs, sur le [site](https://tdabot.fr) ou dans `/config` → Modération.
+- 🎮 **v1.51.0 — Jeux gratuits par boutique** : choisis un salon et un rôle mentionné différents pour Epic Games, Steam et GOG, depuis le [dashboard](https://tdabot.fr/dashboard). Laissés vides, ils reprennent le salon et le rôle généraux.
 - 📊 **v1.50.0 — Statistiques du serveur sur le site** : dans le [dashboard](https://tdabot.fr/dashboard), l'onglet 📊 Stats montre ton serveur en direct (mis à jour toutes les 15 secondes) et sur 7, 30 ou 90 jours : membres, vocal, boosts, courbes des messages, des arrivées et des départs, heures et jours les plus actifs, salons, membres les plus actifs, modération, tickets, répartition des rôles, top XP et top argent.
 - 🏷️ **v1.49.0 — Panneaux de rôles sur le site** : dans le [dashboard](https://tdabot.fr/dashboard), module Rôles-réactions, crée un panneau en une fois (salon, titre, texte, couleur, image, boutons ou réactions, choix unique) avec tous ses rôles, et vois le résultat en direct avant de publier. Les panneaux déjà publiés, même ceux faits avec `/roles`, se modifient au même endroit. Les boutons peuvent aussi être gris, bleus, verts ou rouges.
 - 👥 **v1.48.0 — Membres et animations sur le site** : dans le [dashboard](https://tdabot.fr/dashboard), cherche un membre et ouvre sa fiche (casier, indice de confiance, rôles). Tu peux l'avertir, l'exclure, l'expulser, le bannir ou le débannir, changer son pseudo, gérer ses rôles, son XP et son argent, ou ajouter une note privée. Tu peux aussi lancer un giveaway, un sondage ou une partie d'airsoft avec toutes les options des commandes. Chaque action demande la même permission Discord que sa commande.
@@ -76,7 +78,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🛡️ **Protection** | Anti-raid, anti-invitations avec salons autorisés, verrouillage du serveur, bilan de sécurité hebdomadaire noté sur 100 |
 | 🔨 **Modération** | `/warn`, `/mute`, `/kick`, `/ban` temporaire, `/clear`, `/purge`… casier des sanctions et échelle automatique |
 | 🛡️ **Indice de confiance** | Note sur 100 de chaque membre selon ses sanctions sur tous les serveurs du bot, affichée à l'arrivée et avec `/utilisateur` |
-| 🚫 **Mots interdits** | Supprime les messages contenant les mots choisis, même déguisés |
+| 🚫 **Mots interdits** | Liste par défaut de 200 mots et mots de ton choix, reconnus même mal écrits ou déguisés, avec une liste de mots autorisés |
 | 📜 **Logs** | Messages, membres, rôles, invitations, AutoMod, vocal… et chaque changement fait dans `/config`, avec des salons ignorés au choix |
 | 📖 **Règlement** | Règlement en sections, validé par un bouton qui donne un rôle |
 | 🎫 **Tickets** | Tickets par sujet avec formulaires, prise en charge, priorité, ajout de membres, réouverture, transcription et archives en lecture seule |
@@ -108,7 +110,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 📺 **Annonces YouTube** | Nouvelles vidéos et Shorts annoncés avec le lecteur intégré |
 | 🌐 **Réseaux sociaux** | Panneau avec un bouton par réseau (25 au choix), jusqu'à 10 boutons personnalisés et une fiche contact, mis à jour tout seul |
 | 📣 **Publicité interserveur** | `/pub` : ta pub diffusée chez les partenaires, validée avant publication, un salon par genre si tu veux |
-| 🎮 **Jeux gratuits** | Jeux offerts sur Epic Games, Steam et GOG |
+| 🎮 **Jeux gratuits** | Jeux offerts sur Epic Games, Steam et GOG, avec un salon et un rôle par boutique |
 
 ### 🔊 Vocal, musique et outils
 
