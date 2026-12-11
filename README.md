@@ -9,10 +9,13 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.52.0-blue) ![Site](https://img.shields.io/badge/site-1.16.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.53.1-blue) ![Site](https://img.shields.io/badge/site-1.19.1-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 👥 **v1.53.0 et v1.53.1 — Tous les membres sur le site** : la page Membres du [dashboard](https://tdabot.fr/dashboard) n'affichait que les 24 dernières arrivées. Un bouton « Afficher 24 de plus » charge maintenant la suite jusqu'au dernier membre, et les bots ont leur propre bloc, séparé des membres.
+- 🔐 **Site v1.17.0 à v1.19.1 — Un site plus sûr** : [tdabot.fr](https://tdabot.fr) est mieux protégé : en-têtes de sécurité, scripts non autorisés bloqués, pages privées jamais indexées ni gardées en cache, et blocage des adresses abusives renforcé.
+- ⭐ **v1.52.1 — Salons vocaux sans XP** : les salons vocaux peuvent maintenant être choisis dans « Salons sans XP » sur le site, et ils ne donnent vraiment plus d'XP.
 - 🚫 **v1.52.0 — Filtre de mots interdits plus malin** : une liste par défaut de 200 insultes, termes haineux et acronymes, en français et en anglais, est activée d'office (et désactivable). Le filtre reconnaît aussi les fautes, l'écriture phonétique, les chiffres et symboles à la place des lettres, les lettres répétées ou espacées, les mots collés et les lettres stylées. Une liste de mots autorisés évite les erreurs, sur le [site](https://tdabot.fr) ou dans `/config` → Modération.
 - 🎮 **v1.51.0 — Jeux gratuits par boutique** : choisis un salon et un rôle mentionné différents pour Epic Games, Steam et GOG, depuis le [dashboard](https://tdabot.fr/dashboard). Laissés vides, ils reprennent le salon et le rôle généraux.
 - 📊 **v1.50.0 — Statistiques du serveur sur le site** : dans le [dashboard](https://tdabot.fr/dashboard), l'onglet 📊 Stats montre ton serveur en direct (mis à jour toutes les 15 secondes) et sur 7, 30 ou 90 jours : membres, vocal, boosts, courbes des messages, des arrivées et des départs, heures et jours les plus actifs, salons, membres les plus actifs, modération, tickets, répartition des rôles, top XP et top argent.
