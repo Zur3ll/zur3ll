@@ -87,7 +87,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 📖 **Règlement** | Règlement en sections, validé par un bouton qui donne un rôle |
 | 🎫 **Tickets** | Tickets par sujet avec formulaires, prise en charge, priorité, ajout de membres, réouverture, transcription et archives en lecture seule |
 | 📅 **Absences du staff** | Formulaire d'absence, validation par les responsables, retour annoncé |
-| 🧭 **Gestion du staff** | Grades, équipes, organigramme, fiches de chacun, arrivées, promotions et départs avec journal |
+| 🧭 **Gestion du staff** | Grades, équipes, organigramme, fiches de chacun, arrivées, promotions et départs avec journal, préfixe de pseudo par rôle |
 | 📋 **Convocations** | Convoquer le staff ou les membres, en public ou en MP, réponses Reçu / Indisponible suivies en direct |
 
 ### 🎉 Communauté et animation
