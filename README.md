@@ -9,10 +9,11 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.55.0-blue) ![Site](https://img.shields.io/badge/site-1.20.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.56.0-blue) ![Site](https://img.shields.io/badge/site-1.21.1-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🔞 **v1.56.0 — Vérification d'âge pour l'assistant IA** : l'assistant est réservé aux 18 ans et plus, et l'âge se vérifie maintenant avec la carte d'identité, envoyée depuis ton profil sur [tdabot.fr](https://tdabot.fr/dashboard). Le créateur du bot vérifie et tu reçois la réponse en MP. Les photos sont chiffrées, vues seulement par le créateur, et supprimées dès sa réponse ou au bout de 7 jours : seul le résultat est gardé.
 - 📨 **v1.55.0 — Qui l'a invité** : le message d'arrivée peut afficher « Invité par @… », et le message de départ « Avait été invité par @… ». Une case pour chacun sur le [dashboard](https://tdabot.fr/dashboard) → Arrivées et départs, ou la variable `{inviter}` dans le texte. La personne qui a invité n'est pas notifiée.
 - 🏷️ **v1.54.0 et v1.54.1 — Préfixe de pseudo du staff** : sur le [dashboard](https://tdabot.fr/dashboard) → Staff, choisis un préfixe pour chaque rôle du staff (ex. 「T」 pour Taverner). Le bot l'ajoute tout seul devant le pseudo, le remet si le membre se renomme, le change avec son rôle et le retire s'il quitte le staff.
 - 👥 **v1.53.0 et v1.53.1 — Tous les membres sur le site** : la page Membres du [dashboard](https://tdabot.fr/dashboard) n'affichait que les 24 dernières arrivées. Un bouton « Afficher 24 de plus » charge maintenant la suite jusqu'au dernier membre, et les bots ont leur propre bloc, séparé des membres.
@@ -126,7 +127,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🎵 **Musique** | SoundCloud, Spotify, YouTube, Apple Music, file d'attente, boucle, volume |
 | 🌍 **Traduction** | `/traduire` ou clic droit sur un message |
 | 🗣️ **Langue du bot** | Tout le bot en français ou en anglais (noms des commandes compris), au choix avec `/language` ou selon la langue de la communauté |
-| 🤖 **Assistant IA** | T'DA répond à tes questions avec sa voix de radio, et peut préparer une sanction (avec confirmation). Réservé aux 18 ans et plus |
+| 🤖 **Assistant IA** | T'DA répond à tes questions avec sa voix de radio, et peut préparer une sanction (avec confirmation). Réservé aux 18 ans et plus, âge vérifié |
 | 🔢 **Compteurs** | Membres, personnes en ligne, boosts, parties créées… ou compteurs personnalisés |
 | 🖥️ **Site et dashboard** | [tdabot.fr](https://tdabot.fr) : statut en direct, historique des nouveautés, contact, tchat avec le créateur, ton profil, et dashboard pour régler tous les modules et la boutique, gérer les membres et lancer des animations depuis le navigateur |
 | 📈 **Statistiques** | Graphiques d'activité, classements, bilan hebdomadaire, statistiques en direct sur le site, option pour ne pas être compté |
