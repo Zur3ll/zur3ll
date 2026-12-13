@@ -9,10 +9,11 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.56.0-blue) ![Site](https://img.shields.io/badge/site-1.21.1-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.57.1-blue) ![Site](https://img.shields.io/badge/site-1.23.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🎯 **v1.57.0 et v1.57.1 — Parties d'airsoft réservées aux 18 ans et plus** : créer une partie, s'inscrire (liste d'attente comprise) ou répondre « Peut-être » demande maintenant l'âge vérifié, sur tous les serveurs. C'est la même vérification que pour l'assistant IA, à faire une seule fois depuis ton profil sur [tdabot.fr](https://tdabot.fr/dashboard). « Je ne viens pas » reste libre. Le graphique des heures les plus actives se remplit de nouveau, et le bilan hebdomadaire part bien le lundi à 9 h. Côté site (v1.22.0 à v1.23.0), la page Statut gère mieux les coupures.
 - 🔞 **v1.56.0 — Vérification d'âge pour l'assistant IA** : l'assistant est réservé aux 18 ans et plus, et l'âge se vérifie maintenant avec la carte d'identité, envoyée depuis ton profil sur [tdabot.fr](https://tdabot.fr/dashboard). Le créateur du bot vérifie et tu reçois la réponse en MP. Les photos sont chiffrées, vues seulement par le créateur, et supprimées dès sa réponse ou au bout de 7 jours : seul le résultat est gardé.
 - 📨 **v1.55.0 — Qui l'a invité** : le message d'arrivée peut afficher « Invité par @… », et le message de départ « Avait été invité par @… ». Une case pour chacun sur le [dashboard](https://tdabot.fr/dashboard) → Arrivées et départs, ou la variable `{inviter}` dans le texte. La personne qui a invité n'est pas notifiée.
 - 🏷️ **v1.54.0 et v1.54.1 — Préfixe de pseudo du staff** : sur le [dashboard](https://tdabot.fr/dashboard) → Staff, choisis un préfixe pour chaque rôle du staff (ex. 「T」 pour Taverner). Le bot l'ajoute tout seul devant le pseudo, le remet si le membre se renomme, le change avec son rôle et le retire s'il quitte le staff.
@@ -99,7 +100,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 👋 **Arrivées & départs** | Messages de bienvenue et d'au revoir personnalisables, avec qui a invité le membre |
 | 🎭 **Rôles-réactions** | Rôles avec réactions ou boutons de couleur, réservables aux membres qui ont déjà certains rôles, à créer et modifier aussi depuis le site |
 | 🎉 **Giveaways** | Lancer, terminer, relancer : ils continuent même après un redémarrage |
-| 🎯 **Parties d'airsoft** | Inscriptions par boutons, liste d'attente, rappels en MP, validation par le staff, lien de billetterie |
+| 🎯 **Parties d'airsoft** | Inscriptions par boutons, liste d'attente, rappels en MP, validation par le staff, lien de billetterie, réservées aux 18 ans et plus (âge vérifié) |
 | 💰 **Économie** | Monnaie « T'Coins », travail, classement, boutique avec liens, images et panneau « Commander », réponses publiques ou discrètes |
 | 🎁 **QR codes de récompense** | Le staff crée un code qui donne des T'Coins, valable 24 h |
 | ⭐ **Niveaux et XP** | XP en discutant et en vocal, rôles débloqués, T'Coins à chaque niveau |
