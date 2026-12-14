@@ -9,10 +9,11 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.57.1-blue) ![Site](https://img.shields.io/badge/site-1.23.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-57-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.58.0-blue) ![Site](https://img.shields.io/badge/site-1.24.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-35-orange) ![Commandes](https://img.shields.io/badge/commandes-58-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🎟️ **v1.58.0 — Codes cadeaux** : crée tes propres codes (ex. TAVERNE-2026) à cacher dans une vidéo, un live ou une affiche, et les membres les tapent avec `/code`, même en MP. Chaque code peut donner des T'Coins, de l'XP, un rôle, un article de la boutique ou un message, avec un nombre d'utilisations, une date de fin, une fois par personne ou réservé aux majeurs vérifiés. Gère-les sur le [dashboard](https://tdabot.fr/dashboard) (onglet 🎟️ Codes) ou avec `/codes`. Le créateur peut aussi lancer des codes valables sur tous les serveurs, avec un lot envoyé en MP : gardez l'œil ouvert !
 - 🎯 **v1.57.0 et v1.57.1 — Parties d'airsoft réservées aux 18 ans et plus** : créer une partie, s'inscrire (liste d'attente comprise) ou répondre « Peut-être » demande maintenant l'âge vérifié, sur tous les serveurs. C'est la même vérification que pour l'assistant IA, à faire une seule fois depuis ton profil sur [tdabot.fr](https://tdabot.fr/dashboard). « Je ne viens pas » reste libre. Le graphique des heures les plus actives se remplit de nouveau, et le bilan hebdomadaire part bien le lundi à 9 h. Côté site (v1.22.0 à v1.23.0), la page Statut gère mieux les coupures.
 - 🔞 **v1.56.0 — Vérification d'âge pour l'assistant IA** : l'assistant est réservé aux 18 ans et plus, et l'âge se vérifie maintenant avec la carte d'identité, envoyée depuis ton profil sur [tdabot.fr](https://tdabot.fr/dashboard). Le créateur du bot vérifie et tu reçois la réponse en MP. Les photos sont chiffrées, vues seulement par le créateur, et supprimées dès sa réponse ou au bout de 7 jours : seul le résultat est gardé.
 - 📨 **v1.55.0 — Qui l'a invité** : le message d'arrivée peut afficher « Invité par @… », et le message de départ « Avait été invité par @… ». Une case pour chacun sur le [dashboard](https://tdabot.fr/dashboard) → Arrivées et départs, ou la variable `{inviter}` dans le texte. La personne qui a invité n'est pas notifiée.
@@ -102,7 +103,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🎉 **Giveaways** | Lancer, terminer, relancer : ils continuent même après un redémarrage |
 | 🎯 **Parties d'airsoft** | Inscriptions par boutons, liste d'attente, rappels en MP, validation par le staff, lien de billetterie, réservées aux 18 ans et plus (âge vérifié) |
 | 💰 **Économie** | Monnaie « T'Coins », travail, classement, boutique avec liens, images et panneau « Commander », réponses publiques ou discrètes |
-| 🎁 **QR codes de récompense** | Le staff crée un code qui donne des T'Coins, valable 24 h |
+| 🎁 **Codes cadeaux et QR codes** | Codes à taper avec `/code` (T'Coins, XP, rôle, article, message) avec limites et 18+, et QR codes qui donnent des T'Coins |
 | ⭐ **Niveaux et XP** | XP en discutant et en vocal, rôles débloqués, T'Coins à chaque niveau |
 | 🎂 **Anniversaires** | Annonce le jour J et rôle d'anniversaire, sur un seul serveur ou sur tous tes serveurs |
 | 🎄 **Calendrier de l'Avent** | Une case par jour du 1er au 24 décembre, récompense visible par toi seul, et tirage de Noël avec cartes cadeaux à gagner |
