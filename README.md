@@ -9,10 +9,13 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.62.0-blue) ![Site](https://img.shields.io/badge/site-1.29.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-36-orange) ![Commandes](https://img.shields.io/badge/commandes-59-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.65.0-blue) ![Site](https://img.shields.io/badge/site-1.30.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-37-orange) ![Commandes](https://img.shields.io/badge/commandes-59-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🚨 **v1.65.0 — Incidents de l'hébergeur** : le bot vérifie toutes les 5 minutes si son hébergeur a un incident en cours, et le site peut afficher un bandeau « Incident en cours » sur toutes les pages (site v1.30.0). Tu sais tout de suite pourquoi le bot ne répond pas.
+- ♻️ **v1.64.0 — Restaurer depuis les logs** : un bouton « Restaurer » apparaît sous les salons, rôles, événements et emojis supprimés, les salons et rôles modifiés, les permissions, les rôles d'un membre, les bans et les exclusions. Le bot résume ce qui va se passer, puis tu valides ou annules. Il faut la permission Discord correspondante, et personne ne peut rendre des droits qu'il n'a pas.
+- 🎮 **v1.63.0 — Serveurs de jeu** : ajoute tes serveurs Minecraft (Java et Bedrock), FiveM, RedM ou jeux Steam depuis le [dashboard](https://tdabot.fr/dashboard). Le bot publie leur statut dans un salon et le met à jour en direct (état, joueurs, IP, port). Le staff est prévenu quand un serveur tombe, répond lentement ou revient, avec un mode maintenance pour couper les alertes.
 - 📘 **Site v1.29.0 — Guides d'utilisation** : le guide du bot et le guide du staff se téléchargent en PDF depuis le bas de chaque page de [tdabot.fr](https://tdabot.fr).
 - 🏆 **v1.60.0 à v1.62.0 — Compétitions** : organise des tournois de jeux vidéo, des compétitions d'airsoft et des concours depuis le [dashboard](https://tdabot.fr/dashboard). Élimination directe, double élimination, poules + phase finale ou championnat, en solo ou en équipes jusqu'à 10. Inscriptions par boutons ou depuis le profil, scores confirmés par les deux équipes, concours photo ou clip avec votes ❤️ (l'image s'envoie directement, sur le site ou en MP au bot, et ses données GPS sont retirées), récompenses par place (rôle, T'Coins, XP, code cadeau ou récompense de ton choix, comme un mois de VIP ou une réplique), case 18+ et compétitions avec un serveur partenaire. Chaque compétition a sa page publique sur [tdabot.fr/competitions](https://tdabot.fr/competitions).
 - 🧰 **v1.59.0 — Les outils de chaque module sur le site** : convocations, parties, giveaways (fin précise, conditions, rôle des gagnants), suggestions, bump de la pub, musique et lien de support se gèrent sur la page de leur module. Depuis ton profil, tu t'inscris aux parties, réponds aux convocations et déclares tes absences. Les bilans des statistiques peuvent être journaliers, hebdomadaires ou mensuels, et l'assistant IA est limité à 50 questions par jour.
@@ -90,7 +93,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🔨 **Modération** | `/warn`, `/mute`, `/kick`, `/ban` temporaire, `/clear`, `/purge`… casier des sanctions et échelle automatique |
 | 🛡️ **Indice de confiance** | Note sur 100 de chaque membre selon ses sanctions sur tous les serveurs du bot, affichée à l'arrivée et avec `/utilisateur` |
 | 🚫 **Mots interdits** | Liste par défaut de 200 mots et mots de ton choix, reconnus même mal écrits ou déguisés, avec une liste de mots autorisés |
-| 📜 **Logs** | Messages, membres, rôles, invitations, AutoMod, vocal… et chaque changement fait dans `/config`, avec des salons ignorés au choix |
+| 📜 **Logs** | Messages, membres, rôles, invitations, AutoMod, vocal… et chaque changement fait dans `/config`, avec des salons ignorés au choix, et bouton « Restaurer » pour annuler une suppression, une modification, un ban ou une exclusion |
 | 📖 **Règlement** | Règlement en sections, validé par un bouton qui donne un rôle |
 | 🎫 **Tickets** | Tickets par sujet avec formulaires, prise en charge, priorité, ajout de membres, réouverture, transcription et archives en lecture seule |
 | 📅 **Absences du staff** | Formulaire d'absence, validation par les responsables, retour annoncé |
@@ -123,6 +126,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🌐 **Réseaux sociaux** | Panneau avec un bouton par réseau (25 au choix), jusqu'à 10 boutons personnalisés et une fiche contact, mis à jour tout seul |
 | 📣 **Publicité interserveur** | `/pub` : ta pub diffusée chez les partenaires, validée avant publication, un salon par genre si tu veux |
 | 🎮 **Jeux gratuits** | Jeux offerts sur Epic Games, Steam et GOG, avec un salon et un rôle par boutique |
+| 🖥️ **Serveurs de jeu** | Statut en direct de tes serveurs Minecraft, FiveM, RedM ou Steam (état, joueurs, IP, port), alertes au staff en cas de panne et mode maintenance |
 
 ### 🔊 Vocal, musique et outils
 
