@@ -9,10 +9,11 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.66.0-blue) ![Site](https://img.shields.io/badge/site-1.31.1-blueviolet) ![Modules](https://img.shields.io/badge/modules-38-orange) ![Commandes](https://img.shields.io/badge/commandes-59-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.67.0-blue) ![Site](https://img.shields.io/badge/site-1.32.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-38-orange) ![Commandes](https://img.shields.io/badge/commandes-59-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 📊 **v1.67.0 — Statistiques sur la fiche d'un membre** : dans l'onglet Membres du [dashboard](https://tdabot.fr/dashboard), la fiche de chaque membre montre ses messages, son temps en vocal, ses jours actifs et son rang sur 7, 30 et 90 jours, avec une courbe et ses salons préférés (site v1.32.0, qui met aussi à jour les guides PDF).
 - 📣 **v1.66.0 — Annonces personnalisées et signalements** : compose sur le [dashboard](https://tdabot.fr/dashboard) un message soigné (titre, couleur, images, champs, boutons, mention) avec un aperçu en direct, publie-le dans le salon de ton choix et modifie-le ensuite (site v1.31.0 et v1.31.1, avec un bouton « 📣 Annonces » sur la page du serveur). Tout le monde peut maintenant utiliser `/blacklist` pour signaler une personne avec une raison et une preuve, et le créateur du bot examine la demande. Les formulaires des serveurs de jeu fonctionnent de nouveau sur le site.
 - 🚨 **v1.65.0 — Incidents de l'hébergeur** : le bot vérifie toutes les 5 minutes si son hébergeur a un incident en cours, et le site peut afficher un bandeau « Incident en cours » sur toutes les pages (site v1.30.0). Tu sais tout de suite pourquoi le bot ne répond pas.
 - ♻️ **v1.64.0 — Restaurer depuis les logs** : un bouton « Restaurer » apparaît sous les salons, rôles, événements et emojis supprimés, les salons et rôles modifiés, les permissions, les rôles d'un membre, les bans et les exclusions. Le bot résume ce qui va se passer, puis tu valides ou annules. Il faut la permission Discord correspondante, et personne ne peut rendre des droits qu'il n'a pas.
@@ -142,7 +143,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🤖 **Assistant IA** | T'DA répond à tes questions avec sa voix de radio, et peut préparer une sanction (avec confirmation). Réservé aux 18 ans et plus, âge vérifié |
 | 🔢 **Compteurs** | Membres, personnes en ligne, boosts, parties créées… ou compteurs personnalisés |
 | 🖥️ **Site et dashboard** | [tdabot.fr](https://tdabot.fr) : statut en direct, historique des nouveautés, contact, tchat avec le créateur, ton profil, et dashboard pour régler tous les modules et la boutique, gérer les membres et lancer des animations depuis le navigateur, plus le guide du bot et le guide du staff en PDF |
-| 📈 **Statistiques** | Graphiques d'activité, classements, bilan hebdomadaire, statistiques en direct sur le site, option pour ne pas être compté |
+| 📈 **Statistiques** | Graphiques d'activité, classements, bilan hebdomadaire, statistiques en direct sur le site, fiche de stats de chaque membre sur le dashboard, option pour ne pas être compté |
 
 🔒 **Données personnelles** : avec `/mes-donnees`, chacun peut voir, télécharger ou faire supprimer ses données (RGPD).
 
