@@ -9,10 +9,11 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.67.0-blue) ![Site](https://img.shields.io/badge/site-1.32.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-38-orange) ![Commandes](https://img.shields.io/badge/commandes-59-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.68.0-blue) ![Site](https://img.shields.io/badge/site-1.33.1-blueviolet) ![Modules](https://img.shields.io/badge/modules-40-orange) ![Commandes](https://img.shields.io/badge/commandes-61-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🎵 **v1.68.0 — Lives TikTok (bêta) et annonces de boost** : le bot annonce les lives des comptes TikTok que tu suis, à régler depuis le [dashboard](https://tdabot.fr/dashboard), `/config` ou `/tiktok`. Quand un membre booste le serveur, un message à ton image le remercie (titre, couleur et image au choix). Côté site (v1.33.0 et v1.33.1), les deux se règlent dans « Annonces et réseaux », et l'aperçu des annonces affiche la mise en forme Discord.
 - 📊 **v1.67.0 — Statistiques sur la fiche d'un membre** : dans l'onglet Membres du [dashboard](https://tdabot.fr/dashboard), la fiche de chaque membre montre ses messages, son temps en vocal, ses jours actifs et son rang sur 7, 30 et 90 jours, avec une courbe et ses salons préférés (site v1.32.0, qui met aussi à jour les guides PDF).
 - 📣 **v1.66.0 — Annonces personnalisées et signalements** : compose sur le [dashboard](https://tdabot.fr/dashboard) un message soigné (titre, couleur, images, champs, boutons, mention) avec un aperçu en direct, publie-le dans le salon de ton choix et modifie-le ensuite (site v1.31.0 et v1.31.1, avec un bouton « 📣 Annonces » sur la page du serveur). Tout le monde peut maintenant utiliser `/blacklist` pour signaler une personne avec une raison et une preuve, et le créateur du bot examine la demande. Les formulaires des serveurs de jeu fonctionnent de nouveau sur le site.
 - 🚨 **v1.65.0 — Incidents de l'hébergeur** : le bot vérifie toutes les 5 minutes si son hébergeur a un incident en cours, et le site peut afficher un bandeau « Incident en cours » sur toutes les pages (site v1.30.0). Tu sais tout de suite pourquoi le bot ne répond pas.
@@ -107,6 +108,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | Module | Ce qu'il fait |
 |---|---|
 | 👋 **Arrivées & départs** | Messages de bienvenue et d'au revoir personnalisables, avec qui a invité le membre |
+| 🚀 **Annonces de boost** | Message personnalisé (titre, couleur, image) quand un membre booste le serveur |
 | 🎭 **Rôles-réactions** | Rôles avec réactions ou boutons de couleur, réservables aux membres qui ont déjà certains rôles, à créer et modifier aussi depuis le site |
 | 🎉 **Giveaways** | Lancer, terminer, relancer : ils continuent même après un redémarrage |
 | 🎯 **Parties d'airsoft** | Inscriptions par boutons, liste d'attente, rappels en MP, validation par le staff, lien de billetterie, réservées aux 18 ans et plus (âge vérifié) |
@@ -124,6 +126,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | Module | Ce qu'il fait |
 |---|---|
 | 🟣 **Lives Twitch** | Annonce automatique quand un streamer passe en live, rôle « en live » pour les membres qui streament |
+| 🎵 **Lives TikTok (bêta)** | Annonce automatique quand un compte TikTok suivi passe en live |
 | 📺 **Annonces YouTube** | Nouvelles vidéos et Shorts annoncés avec le lecteur intégré |
 | 🌐 **Réseaux sociaux** | Panneau avec un bouton par réseau (25 au choix), jusqu'à 10 boutons personnalisés et une fiche contact, mis à jour tout seul |
 | 📣 **Annonces personnalisées** | Messages soignés composés sur le site (titre, couleur, images, champs, boutons, mention) avec aperçu en direct, publiés dans le salon de ton choix et modifiables ensuite |
