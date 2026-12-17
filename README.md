@@ -9,10 +9,11 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.65.0-blue) ![Site](https://img.shields.io/badge/site-1.30.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-37-orange) ![Commandes](https://img.shields.io/badge/commandes-59-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.66.0-blue) ![Site](https://img.shields.io/badge/site-1.31.1-blueviolet) ![Modules](https://img.shields.io/badge/modules-38-orange) ![Commandes](https://img.shields.io/badge/commandes-59-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 📣 **v1.66.0 — Annonces personnalisées et signalements** : compose sur le [dashboard](https://tdabot.fr/dashboard) un message soigné (titre, couleur, images, champs, boutons, mention) avec un aperçu en direct, publie-le dans le salon de ton choix et modifie-le ensuite (site v1.31.0 et v1.31.1, avec un bouton « 📣 Annonces » sur la page du serveur). Tout le monde peut maintenant utiliser `/blacklist` pour signaler une personne avec une raison et une preuve, et le créateur du bot examine la demande. Les formulaires des serveurs de jeu fonctionnent de nouveau sur le site.
 - 🚨 **v1.65.0 — Incidents de l'hébergeur** : le bot vérifie toutes les 5 minutes si son hébergeur a un incident en cours, et le site peut afficher un bandeau « Incident en cours » sur toutes les pages (site v1.30.0). Tu sais tout de suite pourquoi le bot ne répond pas.
 - ♻️ **v1.64.0 — Restaurer depuis les logs** : un bouton « Restaurer » apparaît sous les salons, rôles, événements et emojis supprimés, les salons et rôles modifiés, les permissions, les rôles d'un membre, les bans et les exclusions. Le bot résume ce qui va se passer, puis tu valides ou annules. Il faut la permission Discord correspondante, et personne ne peut rendre des droits qu'il n'a pas.
 - 🎮 **v1.63.0 — Serveurs de jeu** : ajoute tes serveurs Minecraft (Java et Bedrock), FiveM, RedM ou jeux Steam depuis le [dashboard](https://tdabot.fr/dashboard). Le bot publie leur statut dans un salon et le met à jour en direct (état, joueurs, IP, port). Le staff est prévenu quand un serveur tombe, répond lentement ou revient, avec un mode maintenance pour couper les alertes.
@@ -124,6 +125,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🟣 **Lives Twitch** | Annonce automatique quand un streamer passe en live, rôle « en live » pour les membres qui streament |
 | 📺 **Annonces YouTube** | Nouvelles vidéos et Shorts annoncés avec le lecteur intégré |
 | 🌐 **Réseaux sociaux** | Panneau avec un bouton par réseau (25 au choix), jusqu'à 10 boutons personnalisés et une fiche contact, mis à jour tout seul |
+| 📣 **Annonces personnalisées** | Messages soignés composés sur le site (titre, couleur, images, champs, boutons, mention) avec aperçu en direct, publiés dans le salon de ton choix et modifiables ensuite |
 | 📣 **Publicité interserveur** | `/pub` : ta pub diffusée chez les partenaires, validée avant publication, un salon par genre si tu veux |
 | 🎮 **Jeux gratuits** | Jeux offerts sur Epic Games, Steam et GOG, avec un salon et un rôle par boutique |
 | 🖥️ **Serveurs de jeu** | Statut en direct de tes serveurs Minecraft, FiveM, RedM ou Steam (état, joueurs, IP, port), alertes au staff en cas de panne et mode maintenance |
