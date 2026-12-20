@@ -9,10 +9,12 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.68.0-blue) ![Site](https://img.shields.io/badge/site-1.33.1-blueviolet) ![Modules](https://img.shields.io/badge/modules-40-orange) ![Commandes](https://img.shields.io/badge/commandes-61-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.70.0-blue) ![Site](https://img.shields.io/badge/site-1.35.0-blueviolet) ![Modules](https://img.shields.io/badge/modules-41-orange) ![Commandes](https://img.shields.io/badge/commandes-61-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🧑‍✈️ **v1.70.0 — Suivi du staff** : le nouvel onglet Équipe du [dashboard](https://tdabot.fr/dashboard) classe le staff sur 7, 30 ou 90 jours, avec pour chacun les messages, le vocal, les jours actifs, les commandes utilisées, les sanctions données et les tickets pris et fermés (temps de réponse et de traitement). Il est réservé aux gestionnaires du serveur (site v1.35.0).
+- 🌍 **v1.69.0 — Parties d'airsoft publiques** : à la publication, choisis une partie privée (ton serveur) ou publique, envoyée à tous les serveurs qui reçoivent les parties externes après validation du créateur du bot. Les inscriptions sont communes. Pour recevoir celles des autres serveurs, active l'option dans `/config` ou sur le [dashboard](https://tdabot.fr/dashboard). Le compteur « Parties créées » est corrigé et peut être remis à 0 (site v1.34.0).
 - 🎵 **v1.68.0 — Lives TikTok (bêta) et annonces de boost** : le bot annonce les lives des comptes TikTok que tu suis, à régler depuis le [dashboard](https://tdabot.fr/dashboard), `/config` ou `/tiktok`. Quand un membre booste le serveur, un message à ton image le remercie (titre, couleur et image au choix). Côté site (v1.33.0 et v1.33.1), les deux se règlent dans « Annonces et réseaux », et l'aperçu des annonces affiche la mise en forme Discord.
 - 📊 **v1.67.0 — Statistiques sur la fiche d'un membre** : dans l'onglet Membres du [dashboard](https://tdabot.fr/dashboard), la fiche de chaque membre montre ses messages, son temps en vocal, ses jours actifs et son rang sur 7, 30 et 90 jours, avec une courbe et ses salons préférés (site v1.32.0, qui met aussi à jour les guides PDF).
 - 📣 **v1.66.0 — Annonces personnalisées et signalements** : compose sur le [dashboard](https://tdabot.fr/dashboard) un message soigné (titre, couleur, images, champs, boutons, mention) avec un aperçu en direct, publie-le dans le salon de ton choix et modifie-le ensuite (site v1.31.0 et v1.31.1, avec un bouton « 📣 Annonces » sur la page du serveur). Tout le monde peut maintenant utiliser `/blacklist` pour signaler une personne avec une raison et une preuve, et le créateur du bot examine la demande. Les formulaires des serveurs de jeu fonctionnent de nouveau sur le site.
@@ -101,6 +103,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🎫 **Tickets** | Tickets par sujet avec formulaires, prise en charge, priorité, ajout de membres, réouverture, transcription et archives en lecture seule |
 | 📅 **Absences du staff** | Formulaire d'absence, validation par les responsables, retour annoncé |
 | 🧭 **Gestion du staff** | Grades, équipes, organigramme, fiches de chacun, arrivées, promotions et départs avec journal, préfixe de pseudo par rôle |
+| 🧑‍✈️ **Suivi du staff** | Classement et activité de chaque membre du staff : commandes, sanctions, tickets et temps de réponse, visible par les gestionnaires sur le dashboard |
 | 📋 **Convocations** | Convoquer le staff ou les membres, en public ou en MP, réponses Reçu / Indisponible suivies en direct |
 
 ### 🎉 Communauté et animation
@@ -111,7 +114,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🚀 **Annonces de boost** | Message personnalisé (titre, couleur, image) quand un membre booste le serveur |
 | 🎭 **Rôles-réactions** | Rôles avec réactions ou boutons de couleur, réservables aux membres qui ont déjà certains rôles, à créer et modifier aussi depuis le site |
 | 🎉 **Giveaways** | Lancer, terminer, relancer : ils continuent même après un redémarrage |
-| 🎯 **Parties d'airsoft** | Inscriptions par boutons, liste d'attente, rappels en MP, validation par le staff, lien de billetterie, réservées aux 18 ans et plus (âge vérifié) |
+| 🎯 **Parties d'airsoft** | Inscriptions par boutons, liste d'attente, rappels en MP, validation par le staff, lien de billetterie, parties privées ou publiques partagées entre serveurs, réservées aux 18 ans et plus (âge vérifié) |
 | 💰 **Économie** | Monnaie « T'Coins », travail, classement, boutique avec liens, images et panneau « Commander », réponses publiques ou discrètes |
 | 🎁 **Codes cadeaux et QR codes** | Codes à taper avec `/code` (T'Coins, XP, rôle, article, message) avec limites et 18+, et QR codes qui donnent des T'Coins |
 | ⭐ **Niveaux et XP** | XP en discutant et en vocal, rôles débloqués, T'Coins à chaque niveau |
