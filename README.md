@@ -9,10 +9,12 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.70.1-blue) ![Site](https://img.shields.io/badge/site-1.35.1-blueviolet) ![Modules](https://img.shields.io/badge/modules-41-orange) ![Commandes](https://img.shields.io/badge/commandes-61-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.72.2-blue) ![Site](https://img.shields.io/badge/site-1.37.1-blueviolet) ![Modules](https://img.shields.io/badge/modules-42-orange) ![Commandes](https://img.shields.io/badge/commandes-62-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 🤝 **v1.71.0 à v1.72.2 — Partenaires** : une page publique [tdabot.fr/partenaires](https://tdabot.fr/partenaires) présente les serveurs partenaires, les personnes partenaires (seulement celles qui sont nommées), les services partenaires hors Discord (logo, description et lien), les avantages et les règles. Les droits des partenaires sont vérifiés en direct grâce à un rôle sur le serveur du créateur, ils peuvent recevoir les nouveautés en avance, et les avantages sont gratuits. Le lien « Partenaires » est maintenant dans le menu du site (site v1.36.1 à v1.37.1).
+- 📨 **v1.70.2 — Qui a invité, en plus fiable** : le bot retrouve plus souvent qui a invité un nouveau membre, même quand deux personnes arrivent en même temps.
 - 🔄 **v1.70.1 — Liste des serveurs du dashboard** : le [dashboard](https://tdabot.fr/dashboard) ne propose plus les serveurs que tu as quittés ou que tu ne gères plus, et le lien « 🔄 Actualiser mes serveurs » relit ta liste sur Discord (site v1.35.1).
 - 🧑‍✈️ **v1.70.0 — Suivi du staff** : le nouvel onglet Équipe du [dashboard](https://tdabot.fr/dashboard) classe le staff sur 7, 30 ou 90 jours, avec pour chacun les messages, le vocal, les jours actifs, les commandes utilisées, les sanctions données et les tickets pris et fermés (temps de réponse et de traitement). Il est réservé aux gestionnaires du serveur (site v1.35.0).
 - 🌍 **v1.69.0 — Parties d'airsoft publiques** : à la publication, choisis une partie privée (ton serveur) ou publique, envoyée à tous les serveurs qui reçoivent les parties externes après validation du créateur du bot. Les inscriptions sont communes. Pour recevoir celles des autres serveurs, active l'option dans `/config` ou sur le [dashboard](https://tdabot.fr/dashboard). Le compteur « Parties créées » est corrigé et peut être remis à 0 (site v1.34.0).
@@ -135,6 +137,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 🌐 **Réseaux sociaux** | Panneau avec un bouton par réseau (25 au choix), jusqu'à 10 boutons personnalisés et une fiche contact, mis à jour tout seul |
 | 📣 **Annonces personnalisées** | Messages soignés composés sur le site (titre, couleur, images, champs, boutons, mention) avec aperçu en direct, publiés dans le salon de ton choix et modifiables ensuite |
 | 📣 **Publicité interserveur** | `/pub` : ta pub diffusée chez les partenaires, validée avant publication, un salon par genre si tu veux |
+| 🤝 **Partenaires** | Serveurs, personnes et services partenaires sur une page publique du site, avec des droits vérifiés en direct par un rôle et des nouveautés en avance |
 | 🎮 **Jeux gratuits** | Jeux offerts sur Epic Games, Steam et GOG, avec un salon et un rôle par boutique |
 | 🖥️ **Serveurs de jeu** | Statut en direct de tes serveurs Minecraft, FiveM, RedM ou Steam (état, joueurs, IP, port), alertes au staff en cas de panne et mode maintenance |
 
