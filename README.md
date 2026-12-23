@@ -9,10 +9,11 @@
 [![Site tdabot.fr](https://img.shields.io/badge/Site%20tdabot.fr-2B2D31?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tdabot.fr)
 [![Conditions et confidentialité](https://img.shields.io/badge/CGU%20%26%20confidentialit%C3%A9-2B2D31?style=for-the-badge)](https://tdabot.fr/cgu)
 
-![Version](https://img.shields.io/badge/version-1.72.2-blue) ![Site](https://img.shields.io/badge/site-1.37.1-blueviolet) ![Modules](https://img.shields.io/badge/modules-42-orange) ![Commandes](https://img.shields.io/badge/commandes-62-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
+![Version](https://img.shields.io/badge/version-1.73.2-blue) ![Site](https://img.shields.io/badge/site-1.38.2-blueviolet) ![Modules](https://img.shields.io/badge/modules-43-orange) ![Commandes](https://img.shields.io/badge/commandes-62-green) ![Langue](https://img.shields.io/badge/langues-fran%C3%A7ais%20%7C%20anglais-lightgrey)
 
 ## 🆕 Dernières nouveautés
 
+- 💬 **v1.73.0 à v1.73.2 — Forums** : à chaque nouveau post d'un forum, le bot propose un bouton « Remplir ma présentation ». Un assistant pose les questions une à une, classées par thèmes si tu veux (jusqu'à 100 par forum), puis publie les réponses mises en forme dans le post, et chacun peut ensuite modifier sa présentation. Les réponses ne sont gardées nulle part ailleurs que dans le post. Tout se règle sur le [dashboard](https://tdabot.fr/dashboard), onglet 💬 Forums (site v1.38.0 à v1.38.2).
 - 🤝 **v1.71.0 à v1.72.2 — Partenaires** : une page publique [tdabot.fr/partenaires](https://tdabot.fr/partenaires) présente les serveurs partenaires, les personnes partenaires (seulement celles qui sont nommées), les services partenaires hors Discord (logo, description et lien), les avantages et les règles. Les droits des partenaires sont vérifiés en direct grâce à un rôle sur le serveur du créateur, ils peuvent recevoir les nouveautés en avance, et les avantages sont gratuits. Le lien « Partenaires » est maintenant dans le menu du site (site v1.36.1 à v1.37.1).
 - 📨 **v1.70.2 — Qui a invité, en plus fiable** : le bot retrouve plus souvent qui a invité un nouveau membre, même quand deux personnes arrivent en même temps.
 - 🔄 **v1.70.1 — Liste des serveurs du dashboard** : le [dashboard](https://tdabot.fr/dashboard) ne propose plus les serveurs que tu as quittés ou que tu ne gères plus, et le lien « 🔄 Actualiser mes serveurs » relit ta liste sur Discord (site v1.35.1).
@@ -104,6 +105,7 @@ Les modules sont rangés comme dans `/config`, en 4 catégories. Chacun s'active
 | 📜 **Logs** | Messages, membres, rôles, invitations, AutoMod, vocal… et chaque changement fait dans `/config`, avec des salons ignorés au choix, et bouton « Restaurer » pour annuler une suppression, une modification, un ban ou une exclusion |
 | 📖 **Règlement** | Règlement en sections, validé par un bouton qui donne un rôle |
 | 🎫 **Tickets** | Tickets par sujet avec formulaires, prise en charge, priorité, ajout de membres, réouverture, transcription et archives en lecture seule |
+| 💬 **Forums** | Assistant de présentation dans les posts d'un forum : questions une à une, classées par thèmes, réponses mises en forme et modifiables ensuite |
 | 📅 **Absences du staff** | Formulaire d'absence, validation par les responsables, retour annoncé |
 | 🧭 **Gestion du staff** | Grades, équipes, organigramme, fiches de chacun, arrivées, promotions et départs avec journal, préfixe de pseudo par rôle |
 | 🧑‍✈️ **Suivi du staff** | Classement et activité de chaque membre du staff : commandes, sanctions, tickets et temps de réponse, visible par les gestionnaires sur le dashboard |
